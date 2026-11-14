@@ -1,0 +1,23 @@
+[
+    {
+        "id": "p01",
+        "nombre": "Entrepà Vegetal",
+        "descripcion": "Entrepà vegetal amb envotits variats.",
+        "precio": 3.5,
+        "imagen": "../src/assets/fotosProductes/bocata.png"     
+    },
+    {
+        "id": "p02",
+        "nombre": "Galetes Oreo",
+        "descripcion": "Galetes de cacao i nata.",
+        "precio": 2.1,
+        "imagen": "../src/assets/fotosProductes/galetes.png"
+    },
+    {
+        "id": "p03",
+        "nombre": "Patates Fregides",
+        "descripcion": "Patates Fregides fetes amb oli d'oliva.",
+        "precio": 1.2,
+        "imagen": "../src/assets/fotosProductes/bocata.png"   
+    }
+]
