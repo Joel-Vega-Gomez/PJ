@@ -14,10 +14,10 @@
 
     <table id="taulaComandes">
         <tr>
-            <td>Producte</td>
-            <td>Quantitat</td>
-            <td>Preu</td>
-            <td>Subtotal</td>
+            <th>Producte</th>
+            <th>Quantitat</th>
+            <th>Preu</th>
+            <th>Subtotal</th>
         </tr>
         <tr>
             <td id="producte"></td>

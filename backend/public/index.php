@@ -10,15 +10,15 @@
         <img src="" alt="" id="logo">
         <p id="titol"></p>
         <nav>
-
-            <p id="inici"></p>
-            <p id="comprar"></p>
-            <p id="finalitzacio"></p>
-            <p id="admin"></p>
-            <p id="politica"></p>
+            <ul>
+                <li><a href="index.php">Inici</a></li>
+                <li><a href="compra.php">Comprar</a></li>
+                <li><a href="finalitzacio.php">Finalització</a></li>
+                <li><a href="admin.php">Administració</a></li>
+                <li><a href="condicions.php">Política</a></li>
+            </ul>
             <button id="cambiarDeTema"></button>
             <button id="carreto"></button>
-
         </nav>
 
     </header>

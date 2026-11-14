@@ -9,15 +9,15 @@
     <h2 id="titol"></h2>
     <p id="descripcio"></p>
 
-    <div id="resumTicket">
+    <div id="resumTicketContainer">
         <p id="resumTicket"></p>
         <p id="dataIHora"></p>
         <table id="taulaTicket">
             <tr>
-                <td>Producte</td>
-                <td>Quantitat</td>
-                <td>Preu</td>
-                <td>Subtotal</td>
+                <th>Prohucte</th>
+                <th>Quantitat</th>
+                <th>Preu</th>
+                <th>Subtotal</th>
             </tr>
             <!-- tr*3>td#producte+td#quantitat+td#preu+td#subtotal -->
             <tr>
@@ -42,16 +42,16 @@
     </div>
 
     <form id="formulariDadesComprador">
-        <label>Nom complet</label>
-        <input type="text" required>
+        <label for="nombre">Nom complet</label>
+        <input type="text" id="nombre" name="nombre" required>
         
-        <label>Telefon</label>
-        <input type="tel" required>
+        <label for="telefono">Telefon</label>
+        <input type="tel" id="telefono" name="telefono" required>
 
-        <label>Correu electronic</label>
-        <input type="email" required>
+        <label for="correu">Correu electronic</label>
+        <input type="email" id="correu" name="correu" required>
 
-        <button>Confirmar comanda</button>
+        <button type="submit">Confirmar comanda</button>
     </form>
     <!-- Footer -->
 </body>

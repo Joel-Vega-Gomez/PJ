@@ -11,10 +11,10 @@
         <p id="info"></p>
         <form>
             <label for="usuari">Usuari</label>
-            <input type="text" name="usuari">
+            <input type="text" id="usuari" name="usuari">
 
             <label for="pass">Contrasenya</label>
-            <input type="text" name="pass">
+            <input type="password" id="pass" name="pass">
 
             <input type="submit" value="Enviar">
         </form>

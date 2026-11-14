@@ -69,10 +69,10 @@
         <p id="buidar"></p>
         <table>
             <tr>
-                <td style="border: 1px solid black;" rowspan="2">---</td>
-                <td style="border: 1px solid black;">---</td>
-                <td style="border: 1px solid black;">---</td>
-                <td style="border: 1px solid black;">---</td>
+                <th style="border: 1px solid black;" rowspan="2">---</th>
+                <th style="border: 1px solid black;">---</th>
+                <th style="border: 1px solid black;">---</th>
+                <th style="border: 1px solid black;">---</th>
             </tr>
             <tr>
                 <td style="border: 1px solid black;" colspan="2">---</td>

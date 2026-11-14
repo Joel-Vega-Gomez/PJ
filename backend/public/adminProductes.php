@@ -2,7 +2,7 @@
 <html lang="ca">
 <head>
     <meta charset="UTF-8">
-    <title>Pàgina Admin, Comandes</title>
+    <title>Pàgina Admin, Productes</title>
 </head>
 <body>
     <!-- Header -->
@@ -35,15 +35,14 @@
             <label for="imagen">Imagen:</label>
             <input type="text" id="imagen" name="imagen">
 
-
-            <input type="checkbox" id="desayuno" name="franjas" value="desayuno">
             <label for="desayuno">Desayuno</label>
-
-            <input type="checkbox" id="comida" name="franjas" value="comida">
+            <input type="checkbox" id="desayuno" name="franjas" value="desayuno">
+            
             <label for="comida">Comida</label>
-
-            <input type="checkbox" id="merienda" name="franjas" value="merienda">
+            <input type="checkbox" id="comida" name="franjas" value="comida">
+            
             <label for="merienda">Merienda</label>
+            <input type="checkbox" id="merienda" name="franjas" value="merienda">
 
             <button type="submit">Crear producto</button>
         </form>
@@ -51,10 +50,10 @@
     <div id="cataleg">
         <table>
             <tr>
-                <td>Nom</td>
-                <td>Preu</td>
-                <td>Editar</td>
-                <td>Eliminar</td>
+                <th>Nom</th>
+                <th>Preu</th>
+                <th>Editar</th>
+                <th>Eliminar</th>
             </tr>
             <tr>
                 <td id="nom"></td>
