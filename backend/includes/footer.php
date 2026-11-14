@@ -1,15 +1,10 @@
 <footer>
-    <div id="grup_treball">
-        <p>Zaid Mouedden</p>
-        <p>Pol Cervera</p>
-        <p>Joel Vega</p>
+    <div id="info">
+        <div id="cantina">a</div>
+        <div id="contacte">b</div>
+        <div id="links">c</div>
     </div>
-
-    <div id="adreça_cantina">
-        <p>Carrer de exemple 123, Barcelona</p>
-    </div>
-
-    <div id="condicions_legals">
-        <a href="">Condicions</a>
+    <div id="copyright">
+        <p>efffff</p>
     </div>
 </footer>
