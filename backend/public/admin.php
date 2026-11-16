@@ -1,3 +1,6 @@
+<?php
+require_once __DIR__ . '/../config/config.php';
+?>
 <!DOCTYPE html>
 <html lang="ca">
 <head>
@@ -5,7 +8,9 @@
     <title>Pàgina admin login</title>
 </head>
 <body>
-    <!-- Header -->
+    <?php
+    include_once __DIR__ . '/../includes/header.php';
+    ?>
     <div id="adminLoginCard">
         <img src="" alt="" id="logo">
         <p id="info"></p>

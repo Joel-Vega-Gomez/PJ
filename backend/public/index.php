@@ -1,3 +1,6 @@
+<?php
+require_once __DIR__ . '/../config/config.php';
+?>
 <!DOCTYPE html>
 <html lang="ca">
 <head>
@@ -5,23 +8,9 @@
     <title>Pàgina inici</title>
 </head>
 <body>
-    <header>
-
-        <img src="" alt="" id="logo">
-        <p id="titol"></p>
-        <nav>
-            <ul>
-                <li><a href="index.php">Inici</a></li>
-                <li><a href="compra.php">Comprar</a></li>
-                <li><a href="finalitzacio.php">Finalització</a></li>
-                <li><a href="admin.php">Administració</a></li>
-                <li><a href="condicions.php">Política</a></li>
-            </ul>
-            <button id="cambiarDeTema"></button>
-            <button id="carreto"></button>
-        </nav>
-
-    </header>
+    <?php
+    include_once __DIR__ . '/../includes/header.php';
+    ?>
     <section id="infoInici"> <!--La imatge de fons se li posa a aquesta section -->
 
         <p id="fraccioDelDia"></p>

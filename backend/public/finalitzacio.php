@@ -1,3 +1,6 @@
+<?php
+require_once __DIR__ . '/../config/config.php';
+?>
 <!DOCTYPE html>
 <html lang="ca">
 <head>
@@ -5,7 +8,9 @@
     <title>Pàgina Finalització</title>
 </head>
 <body>
-    <!-- Header -->
+    <?php
+    include_once __DIR__ . '/../includes/header.php';
+    ?>
     <h2 id="titol"></h2>
     <p id="descripcio"></p>
 

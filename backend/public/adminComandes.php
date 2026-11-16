@@ -1,3 +1,6 @@
+<?php
+require_once __DIR__ . '/../config/config.php';
+?>
 <!DOCTYPE html>
 <html lang="ca">
 <head>
@@ -5,7 +8,9 @@
     <title>Pàgina Admin, Comandes</title>
 </head>
 <body>
-    <!-- Header -->
+    <?php
+    include_once __DIR__ . '/../includes/header.php';
+    ?>
     <h1 id="titol"></h1>
     <p id="info"></p>
     <button id="tancarSessio"></button>

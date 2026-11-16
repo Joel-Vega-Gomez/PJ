@@ -1,3 +1,6 @@
+<?php
+require_once __DIR__ . '/../config/config.php';
+?>
 <!DOCTYPE html>
 <html lang="ca">
 <head>
@@ -5,7 +8,9 @@
     <title>Pàgina politiques</title>
 </head>
 <body>
-    <!-- Header -->
+    <?php
+    include_once __DIR__ . '/../includes/header.php';
+    ?>
     <!-- (h2#titol$$+p#info$$)*8 -->
     <!-- section#seccio$$*8>(h2#titol$$+p#info$$)-->
     <section id="seccio01">
