@@ -1,6 +1,4 @@
-<?php
-require_once __DIR__ . '/../config/config.php';
-?>
+<?php require_once __DIR__ . '/../config/config.php'; ?>
 <!DOCTYPE html>
 <html lang="ca">
 <head>
@@ -12,9 +10,7 @@ require_once __DIR__ . '/../config/config.php';
     
 </head>
 <body>
-    <?php
-    include_once __DIR__ . '/../includes/header.php';
-    ?>
+    <?php require_once __DIR__ . '/../includes/header.php'; ?>
     <section id="infoInici"> <!--La imatge de fons se li posa a aquesta section -->
 
         <p id="fraccioDelDia"></p>
@@ -53,15 +49,6 @@ require_once __DIR__ . '/../config/config.php';
         </div>
 
     </section>
-    <footer>
-        <div id="info">
-            <div id="cantina"></div>
-            <div id="contacte"></div>
-            <div id="links"></div>
-        </div>
-        <div id="copyright">
-            <p></p>
-        </div>
-    </footer>
+    <?php require_once __DIR__ . '/../includes/footer.php'; ?>
 </body>
 </html>

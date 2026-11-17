@@ -1,6 +1,4 @@
-<?php
-require_once __DIR__ . '/../config/config.php';
-?>
+<?php require_once __DIR__ . '/../config/config.php'; ?>
 <!DOCTYPE html>
 <html lang="ca">
 <head>
@@ -8,9 +6,7 @@ require_once __DIR__ . '/../config/config.php';
     <title>Pàgina Compra</title>
 </head>
 <body>
-    <?php
-    include_once __DIR__ . '/../includes/header.php';
-    ?>
+    <?php require_once __DIR__ . '/../includes/header.php'; ?>
     <section id="catalegProductes">
         <h2 id="titol"></h2>
         <p id="descripcio"></p>
@@ -89,6 +85,6 @@ require_once __DIR__ . '/../config/config.php';
         <button id="finalitzarCompra"></button>
 
     </div>
-    <!-- Footer -->
+    <?php require_once __DIR__ . '/../includes/footer.php'; ?>
 </body>
 </html>

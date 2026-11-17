@@ -1,6 +1,4 @@
-<?php
-require_once __DIR__ . '/../config/config.php';
-?>
+<?php require_once __DIR__ . '/../config/config.php'; ?>
 <!DOCTYPE html>
 <html lang="ca">
 <head>
@@ -8,9 +6,7 @@ require_once __DIR__ . '/../config/config.php';
     <title>Pàgina Admin, Comandes</title>
 </head>
 <body>
-    <?php
-    include_once __DIR__ . '/../includes/header.php';
-    ?>
+    <?php require_once __DIR__ . '/../includes/header.php'; ?>
     <h1 id="titol"></h1>
     <p id="info"></p>
     <button id="tancarSessio"></button>
@@ -31,6 +27,6 @@ require_once __DIR__ . '/../config/config.php';
             <td id="subtotal"></td>
         </tr>
     </table>
-    <!-- Footer -->
+    <?php require_once __DIR__ . '/../includes/footer.php'; ?>
 </body>
 </html>

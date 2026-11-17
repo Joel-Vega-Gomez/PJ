@@ -1,6 +1,4 @@
-<?php
-require_once __DIR__ . '/../config/config.php';
-?>
+<?php require_once __DIR__ . '/../config/config.php'; ?>
 <!DOCTYPE html>
 <html lang="ca">
 <head>
@@ -8,9 +6,7 @@ require_once __DIR__ . '/../config/config.php';
     <title>Pàgina politiques</title>
 </head>
 <body>
-    <?php
-    include_once __DIR__ . '/../includes/header.php';
-    ?>
+    <?php require_once __DIR__ . '/../includes/header.php'; ?>
     <!-- (h2#titol$$+p#info$$)*8 -->
     <!-- section#seccio$$*8>(h2#titol$$+p#info$$)-->
     <section id="seccio01">
@@ -45,6 +41,6 @@ require_once __DIR__ . '/../config/config.php';
         <h2 id="titol08"></h2>
         <p id="info08"></p>
     </section>
-    <!-- Footer -->
+    <?php require_once __DIR__ . '/../includes/footer.php'; ?>
 </body>
 </html>
