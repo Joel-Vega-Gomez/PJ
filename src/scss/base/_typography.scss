@@ -5,7 +5,17 @@
     font-style: normal;
 }
 
+.icon-location:before {
+    font-family: 'IcoFont';
+    content: "\e947";
+}
+
 .icon-phone:before {
     font-family: 'IcoFont';
     content: "\e942";
-}  
+}
+
+.icon-drawer2:before {
+    font-family: 'IcoFont';
+    content: "\e95d";
+}
