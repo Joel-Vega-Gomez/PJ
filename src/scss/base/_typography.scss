@@ -1,0 +1,11 @@
+@font-face {
+    font-family: 'IcoFont';
+    src: url('http://localhost:5173/src/public/fonts/icomoon.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+.icon-phone:before {
+    font-family: 'IcoFont';
+    content: "\e942";
+}  
