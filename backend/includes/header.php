@@ -1,7 +1,7 @@
 <?php
 require_once __DIR__ . '/../config/config.php';
 
-$rutaImagen = 'http://localhost:5173/src/assets/logoPJZ.png';
+$rutaImagen = 'fotos/logoPJZ.png';
 
 echo '<header>
 

@@ -5,7 +5,7 @@
         "descripcion": "Entrepà vegetal amb envotits variats.",
         "precio": 3.5,
         "franja-horaria": "esmorzar",
-        "imagen": "http://localhost:5173/src/assets/fotosProductes/bocata.png"
+        "imagen": "fotos/fotosProductes/bocata.png"
     },
     {
         "id": "p02",
@@ -13,7 +13,7 @@
         "descripcion": "Galetes de cacao i nata.",
         "precio": 2.1,
         "franja-horaria": "dinar",
-        "imagen": "http://localhost:5173/src/assets/fotosProductes/galetes.jpg"
+        "imagen": "fotos/fotosProductes/galetes.jpg"
     },
     {
         "id": "p03",
@@ -21,6 +21,6 @@
         "descripcion": "Patates Fregides fetes amb oli d'oliva.",
         "precio": 1.2,
         "franja-horaria": "berenar",
-        "imagen": "http://localhost:5173/src/assets/fotosProductes/patates.jpg"
+        "imagen": "fotos/fotosProductes/patates.jpg"
     }
 ]
