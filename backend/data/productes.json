@@ -16,11 +16,35 @@
         "imagen": "fotos/fotosProductes/galetes.jpg"
     },
     {
-        "id": "p03",
-        "nombre": "Patates Fregides",
-        "descripcion": "Patates Fregides fetes amb oli d'oliva.",
-        "precio": 1.2,
-        "franja-horaria": "berenar",
-        "imagen": "fotos/fotosProductes/patates.jpg"
+        "id": "p04",
+        "nombre": "Aigua Mineral",
+        "descripcion": "Ampolla d'aigua mineral natural de 500 ml.",
+        "precio": 0.8,
+        "franja-horaria": "esmorzar",
+        "imagen": "fotos/fotosProductes/aigua.png"
+    },
+    {
+        "id": "p05",
+        "nombre": "Suc de Taronja",
+        "descripcion": "Ampolla de suc de taronja.",
+        "precio": 1.5,
+        "franja-horaria": "esmorzar",
+        "imagen": "fotos/fotosProductes/sucTaronja.png"
+    },
+    {
+        "id": "p06",
+        "nombre": "Suc de Fruites",
+        "descripcion": "Ampolla de suc de fruites variades.",
+        "precio": 1.5,
+        "franja-horaria": "esmorzar",
+        "imagen": "fotos/fotosProductes/sucFruites.png"
+    },
+    {
+        "id": "p07",
+        "nombre": "Entrepà de Pernil",
+        "descripcion": "Entrepà de pa cruixent farcit de pernil dolç.",
+        "precio": 3.0,
+        "franja-horaria": "esmorzar",
+        "imagen": "fotos/fotosProductes/entrepàPernil.png"
     }
 ]
