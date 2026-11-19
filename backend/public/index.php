@@ -27,7 +27,7 @@ require_once __DIR__ . '/../includes/funcions.php';
         <h2 id="titol"></h2>
         <p id="descripcio"></p>
         <?php
-        carregarProductes();
+        ofertaProductes();
         ?>
         <!-- div#targeta$$.targetaProdcute*3>img#imatgeProducte$$+p#titol+p#descripcio+p#preu+button#comprar -->
         <div id="targeta01" class="targetaProdcute">
