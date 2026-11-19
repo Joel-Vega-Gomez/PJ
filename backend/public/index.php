@@ -1,4 +1,6 @@
-<?php require_once __DIR__ . '/../config/config.php'; ?>
+<?php require_once __DIR__ . '/../config/config.php';
+require_once __DIR__ . '/../includes/funcions.php';
+?>
 <!DOCTYPE html>
 <html lang="ca">
 <head>
@@ -24,7 +26,9 @@
 
         <h2 id="titol"></h2>
         <p id="descripcio"></p>
-
+        <?php
+        carregarProductes();
+        ?>
         <!-- div#targeta$$.targetaProdcute*3>img#imatgeProducte$$+p#titol+p#descripcio+p#preu+button#comprar -->
         <div id="targeta01" class="targetaProdcute">
             <img src="" alt="" id="imatgeProducte01">
