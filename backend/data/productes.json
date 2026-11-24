@@ -5,8 +5,8 @@
         "descripcion": "Entrepà vegetal amb ingredients frescos i variats.",
         "precio": 3.5,
         "franja-horaria": "esmorzar",
-        "imagen": "fotos/fotosProductes/entrepàVegetal.jpg",
-        "diaOfertable": "Monday",
+        "imagen": "fotos\/fotosProductes\/entrepàVegetal.jpg",
+        "diaOfertable": "Sunday",
         "dataOferta": ""
     },
     {
@@ -15,8 +15,8 @@
         "descripcion": "Galetes de cacao i nata.",
         "precio": 2.1,
         "franja-horaria": "dinar",
-        "imagen": "fotos/fotosProductes/galetesOreo.jpg",
-        "diaOfertable": "Tuesday",
+        "imagen": "fotos\/fotosProductes\/galetesOreo.jpg",
+        "diaOfertable": "Sunday",
         "dataOferta": ""
     },
     {
@@ -25,8 +25,8 @@
         "descripcion": "Ampolla d'aigua mineral natural de 500 ml.",
         "precio": 0.8,
         "franja-horaria": "esmorzar",
-        "imagen": "fotos/fotosProductes/aigua.png",
-        "diaOfertable": "Wednesday",
+        "imagen": "fotos\/fotosProductes\/aigua.png",
+        "diaOfertable": "Monday",
         "dataOferta": ""
     },
     {
@@ -35,8 +35,8 @@
         "descripcion": "Ampolla de suc de taronja.",
         "precio": 1.5,
         "franja-horaria": "esmorzar",
-        "imagen": "fotos/fotosProductes/sucTaronja.jpg",
-        "diaOfertable": "Thursday",
+        "imagen": "fotos\/fotosProductes\/sucTaronja.jpg",
+        "diaOfertable": "Sunday",
         "dataOferta": ""
     },
     {
@@ -45,28 +45,28 @@
         "descripcion": "Ampolla de suc de fruites variades.",
         "precio": 1.5,
         "franja-horaria": "esmorzar",
-        "imagen": "fotos/fotosProductes/sucFruites.jpg",
-        "diaOfertable": "Friday",
+        "imagen": "fotos\/fotosProductes\/sucFruites.jpg",
+        "diaOfertable": "",
         "dataOferta": ""
     },
     {
         "id": "p06",
         "nombre": "Entrepà de Pernil",
         "descripcion": "Entrepà de pa cruixent farcit de pernil dolç.",
-        "precio": 3.0,
+        "precio": 3,
         "franja-horaria": "esmorzar",
-        "imagen": "fotos/fotosProductes/entrepàPernil.jpg",
-        "diaOfertable": "Monday",
+        "imagen": "fotos\/fotosProductes\/entrepàPernil.jpg",
+        "diaOfertable": "",
         "dataOferta": ""
     },
     {
         "id": "p07",
         "nombre": "Entrepà de Formatge",
         "descripcion": "Entrepà de pa cruixent farcit de formatge.",
-        "precio": 3.0,
+        "precio": 3,
         "franja-horaria": "esmorzar",
-        "imagen": "fotos/fotosProductes/entrepàFormatge.jpg",
-        "diaOfertable": "Tuesday",
+        "imagen": "fotos\/fotosProductes\/entrepàFormatge.jpg",
+        "diaOfertable": "Monday",
         "dataOferta": ""
     },
     {
@@ -75,8 +75,8 @@
         "descripcion": "Croissant de pasta de full tendre i cruixent.",
         "precio": 1.5,
         "franja-horaria": "esmorzar",
-        "imagen": "fotos/fotosProductes/croissant.jpg",
-        "diaOfertable": "Wednesday",
+        "imagen": "fotos\/fotosProductes\/croissant.jpg",
+        "diaOfertable": "Friday",
         "dataOferta": ""
     },
     {
@@ -85,8 +85,8 @@
         "descripcion": "Donut dolç cobert amb una capa de glacejat.",
         "precio": 1.5,
         "franja-horaria": "esmorzar",
-        "imagen": "fotos/fotosProductes/donutGlacejat.jpg",
-        "diaOfertable": "Thursday",
+        "imagen": "fotos\/fotosProductes\/donutGlacejat.jpg",
+        "diaOfertable": "Monday",
         "dataOferta": ""
     },
     {
@@ -95,18 +95,18 @@
         "descripcion": "Donut tendre recobert de xocolata.",
         "precio": 1.7,
         "franja-horaria": "esmorzar",
-        "imagen": "fotos/fotosProductes/donutXocolata.jpg",
-        "diaOfertable": "Friday",
+        "imagen": "fotos\/fotosProductes\/donutXocolata.jpg",
+        "diaOfertable": "Monday",
         "dataOferta": ""
     },
     {
         "id": "p11",
         "nombre": "Entrepà de Pernil",
         "descripcion": "Entrepà de pa cruixent farcit de pernil.",
-        "precio": 3.0,
+        "precio": 3,
         "franja-horaria": "esmorzar",
-        "imagen": "fotos/fotosProductes/entrepàPernil.jpg",
-        "diaOfertable": "Monday",
+        "imagen": "fotos\/fotosProductes\/entrepàPernil.jpg",
+        "diaOfertable": "Friday",
         "dataOferta": ""
     },
     {
@@ -115,8 +115,8 @@
         "descripcion": "Entrepà amb verdures fresques i ingredients variats.",
         "precio": 3.5,
         "franja-horaria": "esmorzar",
-        "imagen": "fotos/fotosProductes/bocata.png",
-        "diaOfertable": "Tuesday",
+        "imagen": "fotos\/fotosProductes\/bocata.png",
+        "diaOfertable": "Friday",
         "dataOferta": ""
     },
     {
@@ -125,8 +125,8 @@
         "descripcion": "Galetes dolces i cruixents.",
         "precio": 1.5,
         "franja-horaria": "esmorzar",
-        "imagen": "fotos/fotosProductes/galetes.jpg",
-        "diaOfertable": "Wednesday",
+        "imagen": "fotos\/fotosProductes\/galetes.jpg",
+        "diaOfertable": "Friday",
         "dataOferta": ""
     },
     {
@@ -135,18 +135,18 @@
         "descripcion": "Iogurt cremós i natural.",
         "precio": 1.2,
         "franja-horaria": "dinar",
-        "imagen": "fotos/fotosProductes/iogurt.jpg",
-        "diaOfertable": "Thursday",
+        "imagen": "fotos\/fotosProductes\/iogurt.jpg",
+        "diaOfertable": "Tuesday",
         "dataOferta": ""
     },
     {
         "id": "p15",
         "nombre": "Macedònia",
         "descripcion": "Macedònia de fruites fresques variades.",
-        "precio": 2.0,
+        "precio": 2,
         "franja-horaria": "dinar",
-        "imagen": "fotos/fotosProductes/macedonia.jpg",
-        "diaOfertable": "Friday",
+        "imagen": "fotos\/fotosProductes\/macedonia.jpg",
+        "diaOfertable": "Tuesday",
         "dataOferta": ""
     },
     {
@@ -155,8 +155,8 @@
         "descripcion": "Muffin esponjós amb gust de xocolata.",
         "precio": 1.8,
         "franja-horaria": "esmorzar",
-        "imagen": "fotos/fotosProductes/muffinXocolata.jpg",
-        "diaOfertable": "Monday",
+        "imagen": "fotos\/fotosProductes\/muffinXocolata.jpg",
+        "diaOfertable": "Tuesday",
         "dataOferta": ""
     },
     {
@@ -165,7 +165,7 @@
         "descripcion": "Porció de pastís dolç.",
         "precio": 2.5,
         "franja-horaria": "dinar",
-        "imagen": "fotos/fotosProductes/pastis.jpg",
+        "imagen": "fotos\/fotosProductes\/pastis.jpg",
         "diaOfertable": "Tuesday",
         "dataOferta": ""
     },
@@ -175,8 +175,8 @@
         "descripcion": "Bossa de patates fregides cruixents.",
         "precio": 1.5,
         "franja-horaria": "esmorzar",
-        "imagen": "fotos/fotosProductes/patates.jpg",
-        "diaOfertable": "Wednesday",
+        "imagen": "fotos\/fotosProductes\/patates.jpg",
+        "diaOfertable": "Tuesday",
         "dataOferta": ""
     },
     {
@@ -185,7 +185,7 @@
         "descripcion": "Porció de pizza amb ingredients variats.",
         "precio": 2.5,
         "franja-horaria": "dinar",
-        "imagen": "fotos/fotosProductes/pizza.jpg",
+        "imagen": "fotos\/fotosProductes\/pizza.jpg",
         "diaOfertable": "Thursday",
         "dataOferta": ""
     },
@@ -195,7 +195,7 @@
         "descripcion": "Suc de fruites variades en ampolla.",
         "precio": 1.5,
         "franja-horaria": "esmorzar",
-        "imagen": "fotos/fotosProductes/sucFruites.png",
+        "imagen": "fotos\/fotosProductes\/sucFruites.png",
         "diaOfertable": "Friday",
         "dataOferta": ""
     },
@@ -205,8 +205,8 @@
         "descripcion": "Suc de taronja natural en ampolla.",
         "precio": 1.5,
         "franja-horaria": "esmorzar",
-        "imagen": "fotos/fotosProductes/sucTaronja.png",
-        "diaOfertable": "Monday",
+        "imagen": "fotos\/fotosProductes\/sucTaronja.png",
+        "diaOfertable": "Friday",
         "dataOferta": ""
     },
     {
@@ -215,8 +215,8 @@
         "descripcion": "Beguda refrescant de te gelat.",
         "precio": 1.5,
         "franja-horaria": "dinar",
-        "imagen": "fotos/fotosProductes/teGel.jpg",
-        "diaOfertable": "Tuesday",
+        "imagen": "fotos\/fotosProductes\/teGel.jpg",
+        "diaOfertable": "Friday",
         "dataOferta": ""
     },
     {
@@ -225,8 +225,8 @@
         "descripcion": "Producte dolç de xocolata.",
         "precio": 1.5,
         "franja-horaria": "esmorzar",
-        "imagen": "fotos/fotosProductes/xocolata.jpg",
-        "diaOfertable": "Wednesday",
+        "imagen": "fotos\/fotosProductes\/xocolata.jpg",
+        "diaOfertable": "Friday",
         "dataOferta": ""
     },
     {
@@ -235,8 +235,8 @@
         "descripcion": "Cacauets torrats per picar.",
         "precio": 1.2,
         "franja-horaria": "esmorzar",
-        "imagen": "fotos/fotosProductes/cacauets.jpg",
-        "diaOfertable": "Thursday",
+        "imagen": "fotos\/fotosProductes\/cacauets.jpg",
+        "diaOfertable": "Friday",
         "dataOferta": ""
     }
 ]
