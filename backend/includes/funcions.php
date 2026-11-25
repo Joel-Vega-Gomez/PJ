@@ -34,45 +34,51 @@ function carregarProductes(){
 
     // Convertir JSON a array de PHP
     $productos = json_decode($json, true);
+
+    date_default_timezone_set('Europe/Madrid');
+
     $horaActual = date('H:i');
+
+    $estaForaDeHorari = FALSE;
 
     for ($i = 0; $i < count($productos); $i++) {
 
-        if ($productos[$i]["franja-horaria"] == "esmorzar") {
-            if ($horaActual >= ESMORZAR_INICI && $horaActual < ESMORZAR_FINAL) {
-                echo '<div id="targeta01" class="targetaProdcute">
-                    <img src="'.$productos[$i]["imagen"].'" alt="'.$productos[$i]["nombre"].'" id="imatgeProducte01">
-                    <p id="titol">'.$productos[$i]["nombre"].'</p>
-                    <p id="descripcio">'.$productos[$i]["descripcion"].'</p>
-                    <p id="preu">'.$productos[$i]["precio"].'€</p>
-                    <button id="comprar">Comprar</button>
-                </div>';
-            }
-        }
-       
-        elseif ($productos[$i]["franja-horaria"] == "dinar") {
-            if ($horaActual >= DINAR_INICI && $horaActual < DINAR_FINAL) {
-                echo '<div id="targeta01" class="targetaProdcute">
-                    <img src="'.$productos[$i]["imagen"].'" alt="'.$productos[$i]["nombre"].'" id="imatgeProducte01">
-                    <p id="titol">'.$productos[$i]["nombre"].'</p>
-                    <p id="descripcio">'.$productos[$i]["descripcion"].'</p>
-                    <p id="preu">'.$productos[$i]["precio"].'€</p>
-                    <button id="comprar">Comprar</button>
-                </div>';
-            }
+        if (($productos[$i]["franja-horaria"] == "esmorzar") and $horaActual >= ESMORZAR_INICI && $horaActual < ESMORZAR_FINAL) {
+            echo '<div id="targeta01" class="targetaProdcute">
+                <img src="'.$productos[$i]["imagen"].'" alt="'.$productos[$i]["nombre"].'" id="imatgeProducte01">
+                <p id="titol">'.$productos[$i]["nombre"].'</p>
+                <p id="descripcio">'.$productos[$i]["descripcion"].'</p>
+                <p id="preu">'.$productos[$i]["precio"].'€</p>
+                <button id="comprar">Comprar</button>
+            </div>';
+            $estaForaDeHorari = TRUE;
         }
         
-        elseif ($productos[$i]["franja-horaria"] == "berenar") {
-            if ($horaActual >= BERENAR_INICI && $horaActual < BERENAR_FINAL) {
-                echo '<div id="targeta01" class="targetaProdcute">
-                    <img src="'.$productos[$i]["imagen"].'" alt="'.$productos[$i]["nombre"].'" id="imatgeProducte01">
-                    <p id="titol">'.$productos[$i]["nombre"].'</p>
-                    <p id="descripcio">'.$productos[$i]["descripcion"].'</p>
-                    <p id="preu">'.$productos[$i]["precio"].'€</p>
-                    <button id="comprar">Comprar</button>
-                </div>';
-            }
+        elseif (($productos[$i]["franja-horaria"] == "dinar") and $horaActual >= DINAR_INICI && $horaActual < DINAR_FINAL) {
+            echo '<div id="targeta01" class="targetaProdcute">
+                <img src="'.$productos[$i]["imagen"].'" alt="'.$productos[$i]["nombre"].'" id="imatgeProducte01">
+                <p id="titol">'.$productos[$i]["nombre"].'</p>
+                <p id="descripcio">'.$productos[$i]["descripcion"].'</p>
+                <p id="preu">'.$productos[$i]["precio"].'€</p>
+                <button id="comprar">Comprar</button>
+            </div>';
+            $estaForaDeHorari = TRUE;
         }
+        
+        elseif (($productos[$i]["franja-horaria"] == "berenar") and $horaActual >= BERENAR_INICI && $horaActual < BERENAR_FINAL) {
+            echo '<div id="targeta01" class="targetaProdcute">
+                <img src="'.$productos[$i]["imagen"].'" alt="'.$productos[$i]["nombre"].'" id="imatgeProducte01">
+                <p id="titol">'.$productos[$i]["nombre"].'</p>
+                <p id="descripcio">'.$productos[$i]["descripcion"].'</p>
+                <p id="preu">'.$productos[$i]["precio"].'€</p>
+                <button id="comprar">Comprar</button>
+            </div>';
+            $estaForaDeHorari = TRUE;
+        }
+    }
+
+    if ($estaForaDeHorari == FALSE) {
+        echo "Estas fora dels horaris de menjar o no hi ha productes disponibles";
     }
 };
 
