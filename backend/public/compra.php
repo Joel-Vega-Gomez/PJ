@@ -1,4 +1,4 @@
-<?php require_once __DIR__ . '/../config/config.php'; ?>
+<?php require_once __DIR__ . '/../includes/funcions.php'; ?>
 <!DOCTYPE html>
 <html lang="ca">
 <head>
@@ -15,54 +15,7 @@
             <!-- <button id="categoria01"></button><button id="categoria02"></button><button id="categoria03"></button><button id="categoria04"></button><button id="categoria05"></button><button id="categoria06"></button><button id="categoria07"></button> -->
         <!-- Aquesta abreviatura emet genera les 6 targetes -->
         <!-- div#targeta$$.targetaProdcute*3>img#imatgeProducte$$+p#categoria+p#titol+p#descripcio+p#preu+button#comprar -->
-        <div id="targeta01" class="targetaProdcute">
-            <img src="" alt="" id="imatgeProducte01">
-            <!-- <p id="categoria"></p> -->
-            <p id="titol"></p>
-            <p id="descripcio"></p>
-            <p id="preu"></p>
-            <button id="comprar"></button>
-        </div>
-        <div id="targeta02" class="targetaProdcute">
-            <img src="" alt="" id="imatgeProducte02">
-            <!-- <p id="categoria"></p> -->
-            <p id="titol"></p>
-            <p id="descripcio"></p>
-            <p id="preu"></p>
-            <button id="comprar"></button>
-        </div>
-        <div id="targeta03" class="targetaProdcute">
-            <img src="" alt="" id="imatgeProducte03">
-            <!-- <p id="categoria"></p> -->
-            <p id="titol"></p>
-            <p id="descripcio"></p>
-            <p id="preu"></p>
-            <button id="comprar"></button>
-        </div>
-        <div id="targeta04" class="targetaProdcute">
-            <img src="" alt="" id="imatgeProducte04">
-            <!-- <p id="categoria"></p> -->
-            <p id="titol"></p>
-            <p id="descripcio"></p>
-            <p id="preu"></p>
-            <button id="comprar"></button>
-        </div>
-        <div id="targeta05" class="targetaProdcute">
-            <img src="" alt="" id="imatgeProducte05">
-            <!-- <p id="categoria"></p> -->
-            <p id="titol"></p>
-            <p id="descripcio"></p>
-            <p id="preu"></p>
-            <button id="comprar"></button>
-        </div>
-        <div id="targeta06" class="targetaProdcute">
-            <img src="" alt="" id="imatgeProducte06">
-            <!-- <p id="categoria"></p> -->
-            <p id="titol"></p>
-            <p id="descripcio"></p>
-            <p id="preu"></p>
-            <button id="comprar"></button>
-        </div>
+        <?php carregarProductes() ?>
     </section>
     <div id="carreto">
 
