@@ -1,4 +1,5 @@
 <?php
+require_once __DIR__ . '/../config/config.php';
 function validarLogin() {
     if (isset($_POST["enviar"])) {
 
@@ -33,17 +34,48 @@ function carregarProductes(){
 
     // Convertir JSON a array de PHP
     $productos = json_decode($json, true);
+    $horaActual = date('H:i');
 
-    foreach ($productos as $producto) {
-        echo '<div id="targeta01" class="targetaProdcute">
-        <img src="'.$producto["imagen"].'" alt="'.$producto["nombre"].'" id="imatgeProducte01">
-        <p id="titol">'.$producto["nombre"].'</p>
-        <p id="descripcio">'.$producto["descripcion"].'</p>
-        <p id="preu">'.$producto["precio"].'€</p>
-        <button id="comprar">Comprar</button>
-        </div>';
+    for ($i = 0; $i < count($productos); $i++) {
+
+        if ($productos[$i]["franja-horaria"] == "esmorzar") {
+            if ($horaActual >= ESMORZAR_INICI && $horaActual < ESMORZAR_FINAL) {
+                echo '<div id="targeta01" class="targetaProdcute">
+                    <img src="'.$productos[$i]["imagen"].'" alt="'.$productos[$i]["nombre"].'" id="imatgeProducte01">
+                    <p id="titol">'.$productos[$i]["nombre"].'</p>
+                    <p id="descripcio">'.$productos[$i]["descripcion"].'</p>
+                    <p id="preu">'.$productos[$i]["precio"].'€</p>
+                    <button id="comprar">Comprar</button>
+                </div>';
+            }
+        }
+       
+        elseif ($productos[$i]["franja-horaria"] == "dinar") {
+            if ($horaActual >= DINAR_INICI && $horaActual < DINAR_FINAL) {
+                echo '<div id="targeta01" class="targetaProdcute">
+                    <img src="'.$productos[$i]["imagen"].'" alt="'.$productos[$i]["nombre"].'" id="imatgeProducte01">
+                    <p id="titol">'.$productos[$i]["nombre"].'</p>
+                    <p id="descripcio">'.$productos[$i]["descripcion"].'</p>
+                    <p id="preu">'.$productos[$i]["precio"].'€</p>
+                    <button id="comprar">Comprar</button>
+                </div>';
+            }
+        }
+        
+        elseif ($productos[$i]["franja-horaria"] == "berenar") {
+            if ($horaActual >= BERENAR_INICI && $horaActual < BERENAR_FINAL) {
+                echo '<div id="targeta01" class="targetaProdcute">
+                    <img src="'.$productos[$i]["imagen"].'" alt="'.$productos[$i]["nombre"].'" id="imatgeProducte01">
+                    <p id="titol">'.$productos[$i]["nombre"].'</p>
+                    <p id="descripcio">'.$productos[$i]["descripcion"].'</p>
+                    <p id="preu">'.$productos[$i]["precio"].'€</p>
+                    <button id="comprar">Comprar</button>
+                </div>';
+            }
+        }
     }
 };
+
 
 function ofertaProductes() { 
     // Transforma el JSON en Arrays manipulables.
