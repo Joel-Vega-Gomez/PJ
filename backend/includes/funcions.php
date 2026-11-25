@@ -1,4 +1,31 @@
 <?php
+function validarLogin() {
+    if (isset($_POST["enviar"])) {
+
+        if (empty($_POST["usuari"]) || empty($_POST["pass"])) {
+            echo "Missing username/password";
+        }
+
+        if ($_POST["usuari"] == USUARI && $_POST["pass"] == CONTRASENYA) {
+            $_SESSION["usuari"] = $_POST["usuari"];
+            header("Location: adminComandes.php");
+        } else {
+            echo "Usuario o contraseña incorrectos";
+        }
+    }
+}
+
+function tancarSessio() {
+
+    if (isset($_POST["tancarSessio"])) {
+
+        session_unset();
+        session_destroy();
+
+        header("Location: admin.php");
+    }
+}
+
 
 function carregarProductes(){
 
