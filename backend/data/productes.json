@@ -67,14 +67,14 @@
         "franja-horaria": "esmorzar",
         "imagen": "fotos\/fotosProductes\/entrepàFormatge.jpg",
         "diaOfertable": "Monday",
-        "dataOferta": ""
+        "dataOferta": "Monday"
     },
     {
         "id": "p08",
         "nombre": "Croissant",
         "descripcion": "Croissant de pasta de full tendre i cruixent.",
         "precio": 1.5,
-        "franja-horaria": "esmorzar",
+        "franja-horaria": "berenar",
         "imagen": "fotos\/fotosProductes\/croissant.jpg",
         "diaOfertable": "Friday",
         "dataOferta": ""
@@ -87,17 +87,17 @@
         "franja-horaria": "esmorzar",
         "imagen": "fotos\/fotosProductes\/donutGlacejat.jpg",
         "diaOfertable": "Monday",
-        "dataOferta": ""
+        "dataOferta": "Monday"
     },
     {
         "id": "p10",
         "nombre": "Donut de Xocolata",
         "descripcion": "Donut tendre recobert de xocolata.",
         "precio": 1.7,
-        "franja-horaria": "esmorzar",
+        "franja-horaria": "berenar",
         "imagen": "fotos\/fotosProductes\/donutXocolata.jpg",
         "diaOfertable": "Monday",
-        "dataOferta": ""
+        "dataOferta": "Monday"
     },
     {
         "id": "p11",

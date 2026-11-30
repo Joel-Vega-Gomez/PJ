@@ -19,27 +19,6 @@
         <!-- div#targeta$$.targetaProdcute*3>img#imatgeProducte$$+p#categoria+p#titol+p#descripcio+p#preu+button#comprar -->
         <?php carregarProductes() ?>
     </section>
-    <div id="carreto">
-
-        <p id="titol"></p>
-        <p id="buidar"></p>
-        <table>
-            <tr>
-                <th style="border: 1px solid black;" rowspan="2">---</th>
-                <th style="border: 1px solid black;">---</th>
-                <th style="border: 1px solid black;">---</th>
-                <th style="border: 1px solid black;">---</th>
-            </tr>
-            <tr>
-                <td style="border: 1px solid black;" colspan="2">---</td>
-                <td style="border: 1px solid black;">--</td>
-            </tr>
-        </table>
-        <p id="total"></p>
-        <p id="preu"></p>
-        <button id="finalitzarCompra"></button>
-
-    </div>
     <?php require_once __DIR__ . '/../includes/footer.php'; ?>
 </body>
 </html>

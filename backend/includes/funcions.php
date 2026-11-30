@@ -110,7 +110,7 @@ function ofertaProductes() {
     //     echo $productes_Ofertables_Avui[$i]["id"] . "<br>";
     // }
 
-    echo "Productes ofertables avui: " . count($productes_Ofertables_Avui) . "<br>";
+    // echo "Productes ofertables avui: " . count($productes_Ofertables_Avui) . "<br>";
 
 
 
@@ -122,13 +122,13 @@ function ofertaProductes() {
         }
     }
 
-    echo "Productes ofertats: " . $comptador_Productes_Ofertats_Avui . "<br>";
+    // echo "Productes ofertats: " . $comptador_Productes_Ofertats_Avui . "<br>";
     if (count($productes_Ofertables_Avui) != 0) {
 
 
     // Si ja hi ha 3 productes ofertats o tots els disponibles per sota de 3, retorna els que hi ha.
     if ($comptador_Productes_Ofertats_Avui == 3 or count($productes_Ofertables_Avui) == $comptador_Productes_Ofertats_Avui) {
-        echo "Ja hi ha 3 productes ofertats  o la mateixa quantitat de productes totals que ofertats" . "<br>";
+        // echo "Ja hi ha 3 productes ofertats  o la mateixa quantitat de productes totals que ofertats" . "<br>";
         // Aqui acabaria la funcio.
         for ($i = 0; $i < count($productes_Ofertables_Avui); $i++) {
             if ($productes_Ofertables_Avui[$i]["dataOferta"]!=""){
@@ -161,11 +161,11 @@ function ofertaProductes() {
     // Troba quants productes hi ha per ofertar fins a 3
     if (count($productes_Ofertables_Avui)<=3 and count($productes_Ofertables_Avui) >= (count($productes_Ofertables_Avui) - $comptador_Productes_Ofertats_Avui) ) {
         $productes_Per_Ofertar = count($productes_Ofertables_Avui) - $comptador_Productes_Ofertats_Avui;
-        echo "Productes per ofertar fins arribar: " . $productes_Per_Ofertar . "<br>";
+        // echo "Productes per ofertar fins arribar: " . $productes_Per_Ofertar . "<br>";
     } else {
         $productes_Per_Ofertar = 3 - $comptador_Productes_Ofertats_Avui;
         if ($comptador_Productes_Ofertats_Avui < 3) {
-            echo "Productes per ofertar fins arribar: " . $productes_Per_Ofertar . "<br>";
+            // echo "Productes per ofertar fins arribar: " . $productes_Per_Ofertar . "<br>";
         }
     }
     
@@ -183,8 +183,8 @@ function ofertaProductes() {
     if ($productes_Per_Ofertar != 0) { 
         if (count($totals_Sense_Ofertar)==0) {echo "--<br>";} else {
             //Extreure una quantitat definida de indexs (la diferencia entre els ofertats y 3).
-            echo $totals_Sense_Ofertar . "<br>";
-            echo $productes_Per_Ofertar;
+            // echo $totals_Sense_Ofertar . "<br>";
+            // echo $productes_Per_Ofertar;
             if (gettype(array_rand($totals_Sense_Ofertar, $productes_Per_Ofertar)) == "integer" ) {
                 $array_Indexos_Per_Ofertar = array_rand($totals_Sense_Ofertar, 1);
                 // echo $totals_Sense_Ofertar[$array_Indexos_Per_Ofertar]["id"];
@@ -203,12 +203,12 @@ function ofertaProductes() {
     $counter = 0;
     for ($i=0; $i < count($productos); $i++) { 
         if ($productes_En_Oferta[$counter]["id"] == $productos[$i]["id"]) {
-            echo $productos[$i]["id"] . "<br>";
+            // echo $productos[$i]["id"] . "<br>";
             $productos[$i]["dataOferta"] = $diaActual;
             $counter++;
         }
     }
-    echo "<br>------------------------------------------------------------------------------<br>";
+    // echo "<br>------------------------------------------------------------------------------<br>";
 
 
 
@@ -218,8 +218,8 @@ function ofertaProductes() {
 
 
     // Actualitza el JSON amb les modificacions adients.
-    // $jsonActualizado = json_encode($productos, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE);
-    // file_put_contents("../data/productes.json", $jsonActualizado, LOCK_EX);
+    $jsonActualizado = json_encode($productos, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE);
+    file_put_contents("../data/productes.json", $jsonActualizado, LOCK_EX);
 
 
 

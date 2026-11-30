@@ -14,14 +14,6 @@ echo '<footer>
                 <p><span class="icon-location"></span>+34 937 300 700</p>
                 <p><span class="icon-drawer2"></span>cantina@iesthosicodina.cat</p>
             </div>
-            <div id="links">
-                <strong>Links</strong>
-                <li><a href="' . PAGINA_INICI . '">Inici</a></li>
-                <li><a href="' . PAGINA_COMPRA . '">Comprar</a></li>
-                <li><a href="' . PAGINA_FINAL . '">Finalització</a></li>
-                <li><a href="' . PAGINA_ADMIN . '">Administració</a></li>
-                <li><a href="' . PAGINA_CONDICIONS . '">Política</a></li>
-            </div>
         </div>
         <div id="copyright">
             <p></p>
