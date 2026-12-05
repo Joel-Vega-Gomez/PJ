@@ -28,7 +28,7 @@ echo '<header>
                 <li><a href="' . PAGINA_CONDICIONS . '">Política</a></li>
             </ul>
             <button id="cambiarDeTema"></button>
-            <button id="carreto"></button>
+            <button id="carretoHeader"></button>
         </div>
 
     </header>';
