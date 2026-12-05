@@ -1,7 +1,7 @@
 <?php
 // Franjes horaries
     // Esmorzar
-    define('ESMORZAR_INICI', '04:00');
+    define('ESMORZAR_INICI', '00:00');
     define('ESMORZAR_FINAL', '11:00');
 
     // Dinar
@@ -10,7 +10,7 @@
 
     // Berenar
     define('BERENAR_INICI', '17:00');
-    define('BERENAR_FINAL', '4:00');
+    define('BERENAR_FINAL', '00:00');
 
 // Credencials
     define("USUARI", "admin");
