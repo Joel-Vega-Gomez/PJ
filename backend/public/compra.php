@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <title>Pàgina Compra</title>
     <script type="module" src="http://localhost:5173/@vite/client"></script>
-    <script type="module" src="http://localhost:5173/src/js/main.js"></script>
+    <script type="module" src="http://localhost:5173/src/js/tiquet.js"></script>
 </head>
 <body>
     <?php require_once __DIR__ . '/../includes/header.php'; ?>
@@ -15,10 +15,10 @@
         
         <div id="carreto" style="border: 1px solid black; float: right;">
             <h2>Carreto</h2>
-            <p>Vaciar</p>
+            <button id="buidarCarreto">Vaciar</button>
             <table id="taulaTicket">
             </table>
-            <p>Total</p>
+            <p>Total: <strong id="totalTicket">0</strong></p>
             <strong id="preuCarreto"></strong>
             <button id="botoFinalitzar">Finalitzar</button>
         </div>
