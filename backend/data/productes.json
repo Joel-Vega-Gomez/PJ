@@ -4,7 +4,7 @@
         "nombre": "Entrepà Vegetal",
         "descripcion": "Entrepà vegetal amb ingredients frescos i variats.",
         "precio": 3.5,
-        "franja-horaria": "esmorzar",
+        "franja-horaria": "berenar",
         "imagen": "fotos\/fotosProductes\/entrepàVegetal.jpg",
         "diaOfertable": "Sunday",
         "dataOferta": ""
@@ -44,9 +44,9 @@
         "nombre": "Suc de Fruites",
         "descripcion": "Ampolla de suc de fruites variades.",
         "precio": 1.5,
-        "franja-horaria": "esmorzar",
+        "franja-horaria": "berenar",
         "imagen": "fotos\/fotosProductes\/sucFruites.jpg",
-        "diaOfertable": "",
+        "diaOfertable": "Sunday",
         "dataOferta": ""
     },
     {
@@ -54,10 +54,10 @@
         "nombre": "Entrepà de Pernil",
         "descripcion": "Entrepà de pa cruixent farcit de pernil dolç.",
         "precio": 3,
-        "franja-horaria": "esmorzar",
+        "franja-horaria": "berenar",
         "imagen": "fotos\/fotosProductes\/entrepàPernil.jpg",
-        "diaOfertable": "",
-        "dataOferta": ""
+        "diaOfertable": "Saturday",
+        "dataOferta": "Saturday"
     },
     {
         "id": "p07",
@@ -67,7 +67,7 @@
         "franja-horaria": "esmorzar",
         "imagen": "fotos\/fotosProductes\/entrepàFormatge.jpg",
         "diaOfertable": "Monday",
-        "dataOferta": "Monday"
+        "dataOferta": ""
     },
     {
         "id": "p08",
@@ -76,18 +76,18 @@
         "precio": 1.5,
         "franja-horaria": "berenar",
         "imagen": "fotos\/fotosProductes\/croissant.jpg",
-        "diaOfertable": "Friday",
-        "dataOferta": ""
+        "diaOfertable": "Saturday",
+        "dataOferta": "Saturday"
     },
     {
         "id": "p09",
         "nombre": "Donut Glacejat",
         "descripcion": "Donut dolç cobert amb una capa de glacejat.",
         "precio": 1.5,
-        "franja-horaria": "esmorzar",
+        "franja-horaria": "berenar",
         "imagen": "fotos\/fotosProductes\/donutGlacejat.jpg",
-        "diaOfertable": "Monday",
-        "dataOferta": "Monday"
+        "diaOfertable": "Sunday",
+        "dataOferta": ""
     },
     {
         "id": "p10",
@@ -97,7 +97,7 @@
         "franja-horaria": "berenar",
         "imagen": "fotos\/fotosProductes\/donutXocolata.jpg",
         "diaOfertable": "Monday",
-        "dataOferta": "Monday"
+        "dataOferta": ""
     },
     {
         "id": "p11",
