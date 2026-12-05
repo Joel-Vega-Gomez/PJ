@@ -16,16 +16,7 @@
         <div id="carreto" style="border: 1px solid black; float: right;">
             <h2>Carreto</h2>
             <p>Vaciar</p>
-            <table>
-                <tr>
-                    <img src="" alt="">
-                    <strong id="nomProducte"></strong>
-                    <strong id="preuFila"></strong>
-                    <p id="preuProducte"></p>
-                    <button id="botoMenys">-</button>
-                    <button id="botoMes">+</button>
-                    <button id="botoBuidar">Brossa</button>
-                </tr>
+            <table id="taulaTicket">
             </table>
             <p>Total</p>
             <strong id="preuCarreto"></strong>
