@@ -46,7 +46,7 @@ function carregarProductes(){
         if (($productos[$i]["franja-horaria"] == "esmorzar") and $horaActual >= ESMORZAR_INICI && $horaActual < ESMORZAR_FINAL) {
             echo '<div id="targeta01" class="targetaProdcute">
                 <img src="'.$productos[$i]["imagen"].'" alt="'.$productos[$i]["nombre"].'" id="imatgeProducte01">
-                <p id="titol">'.$productos[$i]["nombre"].'</p>
+                <strong id="titol">'.$productos[$i]["nombre"].'</strong>
                 <p id="descripcio">'.$productos[$i]["descripcion"].'</p>
                 <p id="preu">'.$productos[$i]["precio"].'€</p>
                 <button id="comprar">Comprar</button>
@@ -57,7 +57,7 @@ function carregarProductes(){
         elseif (($productos[$i]["franja-horaria"] == "dinar") and $horaActual >= DINAR_INICI && $horaActual < DINAR_FINAL) {
             echo '<div id="targeta01" class="targetaProdcute">
                 <img src="'.$productos[$i]["imagen"].'" alt="'.$productos[$i]["nombre"].'" id="imatgeProducte01">
-                <p id="titol">'.$productos[$i]["nombre"].'</p>
+                <strong id="titol">'.$productos[$i]["nombre"].'</strong>
                 <p id="descripcio">'.$productos[$i]["descripcion"].'</p>
                 <p id="preu">'.$productos[$i]["precio"].'€</p>
                 <button id="comprar">Comprar</button>
@@ -68,7 +68,7 @@ function carregarProductes(){
         elseif (($productos[$i]["franja-horaria"] == "berenar") and $horaActual >= BERENAR_INICI && $horaActual < BERENAR_FINAL) {
             echo '<div id="targeta01" class="targetaProdcute">
                 <img src="'.$productos[$i]["imagen"].'" alt="'.$productos[$i]["nombre"].'" id="imatgeProducte01">
-                <p id="titol">'.$productos[$i]["nombre"].'</p>
+                <strong id="titol">'.$productos[$i]["nombre"].'</strong>
                 <p id="descripcio">'.$productos[$i]["descripcion"].'</p>
                 <p id="preu">'.$productos[$i]["precio"].'€</p>
                 <button id="comprar">Comprar</button>
