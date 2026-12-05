@@ -48,7 +48,7 @@ function carregarProductes(){
                 <img src="'.$productos[$i]["imagen"].'" alt="'.$productos[$i]["nombre"].'" id="imatgeProducte01">
                 <strong id="titol">'.$productos[$i]["nombre"].'</strong>
                 <p id="descripcio">'.$productos[$i]["descripcion"].'</p>
-                <p id="preu">'.$productos[$i]["precio"].'€</p>
+                <p id="preu">'.$productos[$i]["precio"].'<p id="simbol">€</p></p>
                 <button id="comprar">Comprar</button>
             </div>';
             $estaForaDeHorari = TRUE;
@@ -59,7 +59,7 @@ function carregarProductes(){
                 <img src="'.$productos[$i]["imagen"].'" alt="'.$productos[$i]["nombre"].'" id="imatgeProducte01">
                 <strong id="titol">'.$productos[$i]["nombre"].'</strong>
                 <p id="descripcio">'.$productos[$i]["descripcion"].'</p>
-                <p id="preu">'.$productos[$i]["precio"].'€</p>
+                <p id="preu">'.$productos[$i]["precio"].'<p id="simbol">€</p></p>
                 <button id="comprar">Comprar</button>
             </div>';
             $estaForaDeHorari = TRUE;
@@ -70,7 +70,7 @@ function carregarProductes(){
                 <img src="'.$productos[$i]["imagen"].'" alt="'.$productos[$i]["nombre"].'" id="imatgeProducte01">
                 <strong id="titol">'.$productos[$i]["nombre"].'</strong>
                 <p id="descripcio">'.$productos[$i]["descripcion"].'</p>
-                <p id="preu">'.$productos[$i]["precio"].'€</p>
+                <p id="preu">'.$productos[$i]["precio"].'<p id="simbol">€</p></p>
                 <button id="comprar">Comprar</button>
             </div>';
             $estaForaDeHorari = TRUE;
