@@ -219,14 +219,16 @@ function actualitzarTotalTicket() {
 
 function enviarTicket() {
 
-    // Obte els registres de la taula.
+    // Obte els registres de la taula i el total del ticket.
     let filasTaula = taulaTicket.getElementsByTagName("tr");
+    let totalTicket = taulaTicket.closest("div").querySelector("#totalTicket");
 
     // Processa la copia.
     for (let i = 0; i < filasTaula.length; i++) {
+        filasTaula[i].getElementsByTagName("td")[1].remove();
+        filasTaula[i].getElementsByTagName("td")[2].remove();
         filasTaula[i].getElementsByTagName("td")[3].remove();
-        filasTaula[i].getElementsByTagName("td")[4].remove();
-        filasTaula[i].getElementsByTagName("td")[4].remove();
+        filasTaula[i].getElementsByTagName("td")[3].remove();
     }
 
     // Obte el input a emplenar.
@@ -234,6 +236,14 @@ function enviarTicket() {
 
     // Emplena l'input.
     campAEmplenar.value = taulaTicket.outerHTML;
+
+    let pareTotalTicket = document.createElement("p");
+    pareTotalTicket.textContent = "Total: ";
+
+    pareTotalTicket.appendChild(totalTicket);
+
+
+    campAEmplenar.value += pareTotalTicket.outerHTML;
 
     actualitzarTotalTicket();
 
