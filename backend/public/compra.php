@@ -15,10 +15,10 @@
         
         <div id="carreto" style="border: 1px solid black; float: right;">
             <form action="finalitzacio.php" method="post">
+                <input type="hidden" name="ticketPortable" id="ticketPortable">
                 <h2>Carreto</h2>
                 <button id="buidarCarreto" type="button">Vaciar</button>
                 <table id="taulaTicket">
-                    <input type="hidden" name="ticketPortable" id="ticketPortable">
                 </table>
                 <p>Total: <strong id="totalTicket">0</strong></p>
                 <strong id="preuCarreto"></strong>

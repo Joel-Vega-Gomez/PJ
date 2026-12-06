@@ -199,7 +199,7 @@ function actualitzarTotalTicket() {
 
     // Obte tots els productes del ticket.
     let productesTicket = taulaTicket.getElementsByClassName("totalFila");
-    
+
     // Comptador del preu total.
     let preuTotal = 0;
 
@@ -217,11 +217,10 @@ function actualitzarTotalTicket() {
 
 
 
-function enviarTicket()  {
-    
-    // Obte una copia de la taula i els registres.
-    let taulaAEnviar = taulaTicket.cloneNode(true);
-    let filasTaula = taulaAEnviar.getElementsByTagName("tr");
+function enviarTicket() {
+
+    // Obte els registres de la taula.
+    let filasTaula = taulaTicket.getElementsByTagName("tr");
 
     // Processa la copia.
     for (let i = 0; i < filasTaula.length; i++) {
@@ -231,15 +230,39 @@ function enviarTicket()  {
     }
 
     // Obte el input a emplenar.
-    let campAEmplenar = document.getElementById("ticketPortable");
+    let campAEmplenar = taulaTicket.closest("form").querySelector("#ticketPortable");
 
     // Emplena l'input.
-    campAEmplenar.value = taulaAEnviar.outerHTML;
+    campAEmplenar.value = taulaTicket.outerHTML;
 
     actualitzarTotalTicket();
 
 }
 
+
+
+
+
+function desarEnLocal() {
+
+    localStorage.setItem("taulaHTML", taulaTicket.outerHTML);
+
+}
+
+
+
+
+
+function recarregarDadesLocals() {
+
+    let dadesEmmagatzemades = localStorage.getItem("taulaHTML");
+    taulaTicket.replaceChildren();
+    taulaTicket.innerHTML = dadesEmmagatzemades;
+
+}
+
+
+recarregarDadesLocals();
 
 
 // Delega les repsonsabilitats a cada funció en base a la id del disparador del event.
@@ -262,9 +285,9 @@ catalegProductes.addEventListener("click", (e) => {
             buidarCarreto(); break;
     };
 
+    desarEnLocal();
+
     if (e.target.id == "botoFinalitzar") {
         enviarTicket();
     }
 });
-
-
