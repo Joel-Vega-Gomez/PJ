@@ -10,7 +10,7 @@
 
     // Berenar
     define('BERENAR_INICI', '17:00');
-    define('BERENAR_FINAL', '00:00');
+    define('BERENAR_FINAL', '23:59');
 
 // Credencials
     define("USUARI", "admin");
