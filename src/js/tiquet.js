@@ -218,10 +218,28 @@ function actualitzarTotalTicket() {
 
 
 function enviarTicket()  {
+    
 
-    let campAEmplenar = taulaTicket.closest("div").querySelector("#ticketPortable");
-    campAEmplenar.value = taulaTicket.outerHTML;
-    // console.log(campAEmplenar);
+    let taulaAEnviar = taulaTicket.cloneNode(true);
+
+    let filasTaula = taulaAEnviar.getElementsByTagName("tr");
+
+    for (let i = 0; i < filasTaula.length; i++) {
+
+        filasTaula[i].getElementsByTagName("td")[3].remove();
+        filasTaula[i].getElementsByTagName("td")[4].remove();
+        filasTaula[i].getElementsByTagName("td")[4].remove();
+        
+    }
+
+
+    let campAEmplenar = taulaAEnviar.querySelector("#ticketPortable");
+
+    campAEmplenar.value = taulaAEnviar.outerHTML;
+
+    console.log(campAEmplenar);
+
+    actualitzarTotalTicket();
 
 }
 
