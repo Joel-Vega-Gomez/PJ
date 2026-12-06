@@ -219,25 +219,22 @@ function actualitzarTotalTicket() {
 
 function enviarTicket()  {
     
-
+    // Obte una copia de la taula i els registres.
     let taulaAEnviar = taulaTicket.cloneNode(true);
-
     let filasTaula = taulaAEnviar.getElementsByTagName("tr");
 
+    // Processa la copia.
     for (let i = 0; i < filasTaula.length; i++) {
-
         filasTaula[i].getElementsByTagName("td")[3].remove();
         filasTaula[i].getElementsByTagName("td")[4].remove();
         filasTaula[i].getElementsByTagName("td")[4].remove();
-        
     }
 
-
+    // Obte el input a emplenar.
     let campAEmplenar = document.getElementById("ticketPortable");
 
+    // Emplena l'input.
     campAEmplenar.value = taulaAEnviar.outerHTML;
-
-    console.log(campAEmplenar);
 
     actualitzarTotalTicket();
 
@@ -270,4 +267,4 @@ catalegProductes.addEventListener("click", (e) => {
     }
 });
 
-// <input type="hidden" name="ticketPortable" id="ticketPortable">
+
