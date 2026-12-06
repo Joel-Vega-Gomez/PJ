@@ -1,60 +1,69 @@
-<?php require_once __DIR__ . '/../config/config.php'; ?>
+<?php
+if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST["comandaJSON"])) {
+
+    $json = $_POST["comandaJSON"];
+
+    $ruta = __DIR__ . "/../data/comandes.json";
+
+    // Llegir les comandes actuals
+    $comandes = json_decode(file_get_contents($ruta), true);
+
+    // Calcular el següent identificador
+    $id = 0;
+
+    foreach ($comandes as $comanda) {
+        if ($comanda["id"] >= $id) {
+            $id = $comanda["id"] + 1;
+        }
+    }
+
+    // Convertir el JSON rebut
+    $novaComanda = json_decode($json, true);
+
+    // Afegir identificador
+    $novaComanda["id"] = $id;
+
+    // Afegir la nova comanda
+    $comandes[] = $novaComanda;
+
+    // Guardar les comandes
+    file_put_contents(
+        $ruta,
+        json_encode($comandes, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE)
+    );
+
+}
+
+require_once __DIR__ . '/../config/config.php'; 
+
+?>
 <!DOCTYPE html>
 <html lang="ca">
 <head>
     <meta charset="UTF-8">
     <title>Pàgina Finalització</title>
     <script type="module" src="http://localhost:5173/@vite/client"></script>
-    <script type="module" src="http://localhost:5173/src/js/main.js"></script>
+    <script type="module" src="http://localhost:5173/src/js/comanda.js"></script>
 </head>
 <body>
-    <?php
-    // $ticket = $_POST['ticketPortable'];
-    // echo $ticket . "<br><br><br>";
-    // echo $_POST;
-    ?>
     <?php require_once __DIR__ . '/../includes/header.php'; ?>
-    <h2 id="titol"></h2>
-    <p id="descripcio"></p>
+    <h2 id="titol">Revisa la teva Comanda</h2>
+    <p id="descripcio">Algo</p>
 
-    <div id="resumTicketContainer" style="border: 1px solid black;">
-        <p id="resumTicket"></p>
-        <p id="dataIHora"></p>
-        <table id="taulaTicket">
-            <tr>
-                <th>Prohucte</th>
-                <th>Preu</th>
-                <th>Quantitat</th>
-                <th>Subtotal</th>
-            </tr>
+    <div id="comandaContainer" style="border: 1px solid black;">
+        <table id="taulaComanda">
             <?php
             $ticket = $_POST['ticketPortable'];
             echo $ticket;
             ?>
-            <!-- <tr>
-                <td id="producte"></td>
-                <td id="quantitat"></td>
-                <td id="preu"></td>
-                <td id="subtotal"></td>
-            </tr>
-            <tr>
-                <td id="producte"></td>
-                <td id="quantitat"></td>
-                <td id="preu"></td>
-                <td id="subtotal"></td>
-            </tr>
-            <tr>
-                <td id="producte"></td>
-                <td id="quantitat"></td>
-                <td id="preu"></td>
-                <td id="subtotal"></td>
-            </tr> -->
         </table>
     </div>
 
-    <form id="formulariDadesComprador">
+    <form id="formulariDadesComprador" method="POST">
+        <input type="hidden" id="comandaJSON" name="comandaJSON">
+
         <label for="nombre">Nom complet</label>
-        <input type="text" id="nombre" name="nombre" required>
+        <input type="text" id="nombre" name="nombre" value="" required>
         
         <label for="telefono">Telefon</label>
         <input type="tel" id="telefono" name="telefono" required>
