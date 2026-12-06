@@ -233,7 +233,7 @@ function enviarTicket()  {
     }
 
 
-    let campAEmplenar = taulaAEnviar.querySelector("#ticketPortable");
+    let campAEmplenar = document.getElementById("ticketPortable");
 
     campAEmplenar.value = taulaAEnviar.outerHTML;
 
