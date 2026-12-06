@@ -8,6 +8,11 @@
     <script type="module" src="http://localhost:5173/src/js/main.js"></script>
 </head>
 <body>
+    <?php
+    $ticket = $_POST['ticketPortable'];
+    echo $ticket . "<br><br><br>";
+    // echo $_POST;
+    ?>
     <?php require_once __DIR__ . '/../includes/header.php'; ?>
     <h2 id="titol"></h2>
     <p id="descripcio"></p>

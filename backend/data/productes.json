@@ -7,7 +7,7 @@
         "franja-horaria": "berenar",
         "imagen": "fotos\/fotosProductes\/entrepàVegetal.jpg",
         "diaOfertable": "Sunday",
-        "dataOferta": ""
+        "dataOferta": "Sunday"
     },
     {
         "id": "p02",
@@ -37,7 +37,7 @@
         "franja-horaria": "esmorzar",
         "imagen": "fotos\/fotosProductes\/sucTaronja.jpg",
         "diaOfertable": "Sunday",
-        "dataOferta": ""
+        "dataOferta": "Sunday"
     },
     {
         "id": "p05",
@@ -47,7 +47,7 @@
         "franja-horaria": "berenar",
         "imagen": "fotos\/fotosProductes\/sucFruites.jpg",
         "diaOfertable": "Sunday",
-        "dataOferta": ""
+        "dataOferta": "Sunday"
     },
     {
         "id": "p06",
@@ -57,7 +57,7 @@
         "franja-horaria": "berenar",
         "imagen": "fotos\/fotosProductes\/entrepàPernil.jpg",
         "diaOfertable": "Saturday",
-        "dataOferta": "Saturday"
+        "dataOferta": ""
     },
     {
         "id": "p07",
@@ -77,7 +77,7 @@
         "franja-horaria": "berenar",
         "imagen": "fotos\/fotosProductes\/croissant.jpg",
         "diaOfertable": "Saturday",
-        "dataOferta": "Saturday"
+        "dataOferta": ""
     },
     {
         "id": "p09",

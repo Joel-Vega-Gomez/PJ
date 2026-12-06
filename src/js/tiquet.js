@@ -55,14 +55,17 @@ function afegirProducte(e) {
 
     botoMenys.textContent = "-";
     botoMenys.setAttribute("id", "restar");
+    botoMenys.setAttribute("type", "button");
     tdBotoMenys.appendChild(botoMenys);
 
     botoMes.textContent = "+";
-    botoMes.setAttribute("id", "sumar")
+    botoMes.setAttribute("id", "sumar");
+    botoMes.setAttribute("type", "button");
     tdBotoMes.appendChild(botoMes);
 
     botoEliminar.textContent = "B";
-    botoEliminar.setAttribute("id", "eliminar")
+    botoEliminar.setAttribute("id", "eliminar");
+    botoEliminar.setAttribute("type", "button");
     tdBotoEliminar.appendChild(botoEliminar);
 
     totalFila.textContent = preuText;
@@ -213,6 +216,17 @@ function actualitzarTotalTicket() {
 
 
 
+
+function enviarTicket()  {
+
+    let campAEmplenar = taulaTicket.closest("div").querySelector("#ticketPortable");
+    campAEmplenar.value = taulaTicket.outerHTML;
+    // console.log(campAEmplenar);
+
+}
+
+
+
 // Delega les repsonsabilitats a cada funció en base a la id del disparador del event.
 catalegProductes.addEventListener("click", (e) => {
 
@@ -233,4 +247,9 @@ catalegProductes.addEventListener("click", (e) => {
             buidarCarreto(); break;
     };
 
+    if (e.target.id == "botoFinalitzar") {
+        enviarTicket();
+    }
 });
+
+// <input type="hidden" name="ticketPortable" id="ticketPortable">

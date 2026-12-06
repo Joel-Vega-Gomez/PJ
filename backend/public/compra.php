@@ -14,13 +14,16 @@
         <p id="descripcio">Pagina per emplenar el teu carreto.</p>
         
         <div id="carreto" style="border: 1px solid black; float: right;">
-            <h2>Carreto</h2>
-            <button id="buidarCarreto">Vaciar</button>
-            <table id="taulaTicket">
-            </table>
-            <p>Total: <strong id="totalTicket">0</strong></p>
-            <strong id="preuCarreto"></strong>
-            <button id="botoFinalitzar">Finalitzar</button>
+            <form action="finalitzacio.php" method="post">
+                <input type="hidden" name="ticketPortable" id="ticketPortable">
+                <h2>Carreto</h2>
+                <button id="buidarCarreto" type="button">Vaciar</button>
+                <table id="taulaTicket">
+                </table>
+                <p>Total: <strong id="totalTicket">0</strong></p>
+                <strong id="preuCarreto"></strong>
+                <button id="botoFinalitzar" type="submit">Finalitzar</button>
+            </form>
         </div>
 
         <?php carregarProductes() ?>
