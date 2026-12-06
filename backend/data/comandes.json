@@ -2,67 +2,18 @@
     {
         "ticket": [
             {
-                "producte": "Donut de Xocolata",
-                "preu": 1.7,
-                "quantitat": 32,
-                "subtotal": 54.4
-            },
-            {
-                "producte": "Donut Glacejat",
-                "preu": 1.5,
-                "quantitat": 20,
-                "subtotal": 30
-            }
-        ],
-        "dadesClient": {
-            "nom": "alfredo",
-            "telefon": "98324758236758",
-            "email": "alfredo@apruevame.es"
-        },
-        "id": 0
-    },
-    {
-        "ticket": [
-            {
                 "producte": "Entrepà Vegetal",
                 "preu": 3.5,
                 "quantitat": 1,
                 "subtotal": 3.5
-            },
-            {
-                "producte": "Suc de Fruites",
-                "preu": 1.5,
-                "quantitat": 1,
-                "subtotal": 1.5
             }
         ],
+        "total": "3.50",
         "dadesClient": {
-            "nom": "pol",
-            "telefon": "9843569872",
-            "email": "pol@tonto.es"
+            "nom": "wadawda",
+            "telefon": "wdawdawdawdad",
+            "email": "awdawdawdawd@rgrgrdg"
         },
-        "id": 1
-    },
-    {
-        "ticket": [
-            {
-                "producte": "Entrepà de Pernil",
-                "preu": 3,
-                "quantitat": 1,
-                "subtotal": 3
-            },
-            {
-                "producte": "Croissant",
-                "preu": 1.5,
-                "quantitat": 1,
-                "subtotal": 1.5
-            }
-        ],
-        "dadesClient": {
-            "nom": "joel",
-            "telefon": "35327637848",
-            "email": "joel@botapisoe.xn--amineamal-k6af"
-        },
-        "id": 2
+        "id": 0
     }
 ]

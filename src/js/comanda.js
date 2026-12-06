@@ -3,6 +3,7 @@ import "../scss/style.scss"
 
 let container = document.getElementById("comandaContainer");
 let container2 = container.getElementsByTagName("tr");
+let total = document.getElementById("totalTicket").textContent;
 
 
 
@@ -54,6 +55,7 @@ form.addEventListener("submit", () => {
 
     let comanda = {
         ticket: ticket,
+        total: total,
         dadesClient: dadesClient
     };
 
