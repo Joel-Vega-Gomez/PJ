@@ -1,5 +1,20 @@
 import "../scss/style.scss"
 
+if (localStorage.length === 0) {
+    console.log("localStorage está vacío");
+    
+    // Hacer la animacion.
+
+
+} else {
+    console.log("localStorage tiene datos");
+
+    let section = document.getElementById("crearComanda");
+    section.classList.remove("hiden");
+}
+
+// let section = document.getElementById("crearComanda");
+// // section.classList.remove("hiden");
 
 let container = document.getElementById("comandaContainer");
 let container2 = container.getElementsByTagName("tr");
@@ -13,20 +28,13 @@ let ticket = [];
 let dadesClient;
 
 
-let nom
-let telefon
-let email
-
-// let boton = form.querySelector("#enviar");
+let nom;
+let telefon;
+let email;
 
 
-form.addEventListener("submit", () => {
+form.addEventListener("submit", (e) => {
     for (let i = 0; i < container2.length; i++) {
-        console.log(container2[i].querySelector(".titolProducte").textContent);
-        console.log(container2[i].querySelector(".preu").textContent);
-        console.log(container2[i].querySelector(".quantitat").textContent);
-        console.log(container2[i].querySelector(".totalFila").textContent);
-
         ticket.push({
             producte: container2[i].querySelector(".titolProducte").textContent,
             preu: parseFloat(container2[i].querySelector(".preu").textContent),
@@ -34,10 +42,6 @@ form.addEventListener("submit", () => {
             subtotal: parseFloat(container2[i].querySelector(".totalFila").textContent)
         });
     }
-
-
-
-
 
     nom = document.getElementById("nombre").value;
     telefon = document.getElementById("telefono").value;
@@ -49,10 +53,6 @@ form.addEventListener("submit", () => {
         email: email
     }
 
-    console.log(nom);
-    console.log(telefon);
-    console.log(email);
-
     let comanda = {
         ticket: ticket,
         total: total,
@@ -60,38 +60,7 @@ form.addEventListener("submit", () => {
     };
 
     document.getElementById("comandaJSON").value = JSON.stringify(comanda);
-    localStorage.removeItem("taulaHTML");
+    // localStorage.removeItem("taulaHTML");
+    localStorage.clear();
+
 });
-
-
-
-// for (let i = 0; i < container2.length; i++) {
-//     console.log(container2[i].querySelector(".titolProducte").textContent); 
-//     console.log(container2[i].querySelector(".preu").textContent); 
-//     console.log(container2[i].querySelector(".quantitat").textContent); 
-//     console.log(container2[i].querySelector(".totalFila").textContent); 
-// }
-
-
-
-
-// for (let j = 0; j < form.length; j++) {
-//     console.log(form[j]); 
-//     nom = document.getElementById("nombre").value;
-//     telefon = document.getElementById("telefono").value;
-//     email = document.getElementById("correu").value;
-
-//     console.log(nom); 
-//     console.log(telefon); 
-//     console.log(email); 
-// }
-
-
-// dadesClient = {
-//     nom: nom,
-//     telefon: telefon,
-//     email: email
-// }
-
-
-

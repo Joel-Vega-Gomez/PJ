@@ -47,32 +47,34 @@ require_once __DIR__ . '/../config/config.php';
 </head>
 <body>
     <?php require_once __DIR__ . '/../includes/header.php'; ?>
-    <h2 id="titol">Revisa la teva Comanda</h2>
-    <p id="descripcio">Algo</p>
+    <section id="crearComanda" class="hiden">
+        <h2 id="titol">Revisa la teva Comanda</h2>
+        <p id="descripcio">Algo</p>
 
-    <div id="comandaContainer" style="border: 1px solid black;">
-        <table id="taulaComanda">
-            <?php
-            $ticket = $_POST['ticketPortable'];
-            echo $ticket;
-            ?>
-        </table>
-    </div>
+        <div id="comandaContainer" style="border: 1px solid black;">
+            <table id="taulaComanda">
+                <?php
+                $ticket = $_POST['ticketPortable'];
+                echo $ticket;
+                ?>
+            </table>
+        </div>
 
-    <form id="formulariDadesComprador" method="POST">
-        <input type="hidden" id="comandaJSON" name="comandaJSON">
+        <form id="formulariDadesComprador" method="POST">
+            <input type="hidden" id="comandaJSON" name="comandaJSON">
 
-        <label for="nombre">Nom complet</label>
-        <input type="text" id="nombre" name="nombre" value="" required>
-        
-        <label for="telefono">Telefon</label>
-        <input type="tel" id="telefono" name="telefono" required>
+            <label for="nombre">Nom complet</label>
+            <input type="text" id="nombre" name="nombre" value="" required>
+            
+            <label for="telefono">Telefon</label>
+            <input type="tel" id="telefono" name="telefono" required>
 
-        <label for="correu">Correu electronic</label>
-        <input type="email" id="correu" name="correu" required>
+            <label for="correu">Correu electronic</label>
+            <input type="email" id="correu" name="correu" required>
 
-        <button type="submit" id="enviar">Confirmar comanda</button>
-    </form>
+            <button type="submit" id="enviar">Confirmar comanda</button>
+        </form>
+    </section>
     <?php require_once __DIR__ . '/../includes/footer.php'; ?>
 </body>
 </html>

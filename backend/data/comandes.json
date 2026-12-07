@@ -2,18 +2,52 @@
     {
         "ticket": [
             {
-                "producte": "Entrepà Vegetal",
-                "preu": 3.5,
-                "quantitat": 1,
-                "subtotal": 3.5
+                "producte": "Galetes",
+                "preu": 1.5,
+                "quantitat": 2,
+                "subtotal": 3
             }
         ],
-        "total": "3.50",
+        "total": "3.00",
         "dadesClient": {
-            "nom": "wadawda",
-            "telefon": "wdawdawdawdad",
-            "email": "awdawdawdawd@rgrgrdg"
+            "nom": "asd",
+            "telefon": "asd",
+            "email": "asd@asd.boom"
         },
         "id": 0
+    },
+    {
+        "ticket": [
+            {
+                "producte": "Galetes",
+                "preu": 1.5,
+                "quantitat": 2,
+                "subtotal": 3
+            }
+        ],
+        "total": "3.00",
+        "dadesClient": {
+            "nom": "asd",
+            "telefon": "asd",
+            "email": "asd@asd.boom"
+        },
+        "id": 1
+    },
+    {
+        "ticket": [
+            {
+                "producte": "Galetes",
+                "preu": 1.5,
+                "quantitat": 2,
+                "subtotal": 3
+            }
+        ],
+        "total": "3.00",
+        "dadesClient": {
+            "nom": "asd",
+            "telefon": "asd",
+            "email": "asd@asd.boom"
+        },
+        "id": 2
     }
 ]
