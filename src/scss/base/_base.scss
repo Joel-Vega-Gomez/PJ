@@ -1,3 +1,20 @@
 .hiden {
     display: none;
 }
+
+// Animació de confirmacio de comanda.
+#tickComandes {
+    width: 100px;
+    opacity: 0;
+    animation: aparecer 2s ease forwards;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+/////////////////////////////////////

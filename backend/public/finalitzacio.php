@@ -31,7 +31,11 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST["comandaJSON"])) {
         $ruta,
         json_encode($comandes, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE)
     );
-
+    
+    // Redirigir per evitar reenviar el formulari amb F5
+    header("Location: " . $_SERVER['PHP_SELF']);
+    exit;
+    
 }
 
 require_once __DIR__ . '/../config/config.php'; 
@@ -47,6 +51,7 @@ require_once __DIR__ . '/../config/config.php';
 </head>
 <body>
     <?php require_once __DIR__ . '/../includes/header.php'; ?>
+    <img id="tickComandes" src="fotos/tickComandes.png" alt="tickComandes.png" class="hiden animar">
     <section id="crearComanda" class="hiden">
         <h2 id="titol">Revisa la teva Comanda</h2>
         <p id="descripcio">Algo</p>
