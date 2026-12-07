@@ -16,10 +16,35 @@ function validarLogin() {
     }
 }
 
+function mostrarProductes() {
+    $ruta = __DIR__ . "/../data/productes.json";
 
+    $json = file_get_contents($ruta);
 
+    $productes = json_decode($json, true);
 
+    if (empty($productes)) {
+        echo "<tr><td colspan='4'>No hi ha productes.</td></tr>";
+        return;
+    }
 
+    foreach ($productes as $producte) {
+        echo "
+            <tr>
+                <td id='producto'>" . htmlspecialchars($producte["nombre"]) . "</td>
+                <td>" . htmlspecialchars($producte["precio"]) . " €</td>
+                <td>
+                    <button class='editar' data-id='" . htmlspecialchars($producte["id"]) . "'>Editar</button>
+                </td>
+                <td>
+                    <form method='post'>
+                        <button type='submit' class='eliminar' name='idProducte' value='" . htmlspecialchars($producte["id"]) . "'>Eliminar</button>
+                    </form>
+                </td>
+            </tr>
+        ";
+    }
+}
 
 
 function mostrarTickets() {

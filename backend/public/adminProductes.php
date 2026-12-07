@@ -13,10 +13,37 @@ tancarSessio();
     <meta charset="UTF-8">
     <title>Pàgina Admin, Productes</title>
     <script type="module" src="http://localhost:5173/@vite/client"></script>
-    <script type="module" src="http://localhost:5173/src/js/main.js"></script>
+    <script type="module" src="http://localhost:5173/src/js/cataleg.js"></script>
 </head>
 <body>
     <?php require_once __DIR__ . '/../includes/headerAdmin.php'; ?>
+    <?php
+        if ($_SERVER["REQUEST_METHOD"] == "POST") {
+            // Id de producte pasat per parametre.
+            $idProducte = $_POST["idProducte"];
+
+            $ruta = __DIR__ . "/../data/productes.json";
+            $json = file_get_contents($ruta);
+            $productes = json_decode($json, true);
+
+            
+            // Recorre els productes troba el id coincident i l'elimina.
+            foreach ($productes as $indice => $producte) {
+                if ($producte["id"] == $idProducte) unset($productes[$indice]);
+            }
+
+            // Reorganizar índices del array
+            $productes = array_values($productes);
+
+
+            $jsonActualitzat = json_encode($productes, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE);
+            file_put_contents($ruta, $jsonActualitzat);
+
+            // Evitar reenviament del formulari.
+            header("Location: " . $_SERVER["PHP_SELF"]);
+            exit;
+        }
+?>
     <h1 id="titol"></h1>
     <p id="info"></p>
     <button id="comandes"></button>
@@ -54,6 +81,20 @@ tancarSessio();
             <label for="merienda">Merienda</label>
             <input type="checkbox" id="merienda" name="franjas" value="merienda">
 
+            <label for="dia">Dia</label>
+            <select id="dia" name="dia">
+            <?php
+                $diaActual = date("l");
+                $dias = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
+                foreach ($dias as $dia) {
+                    if ($diaActual == $dia) {
+                        echo '<option value="'.$dia.'" selected>'.$dia.'</option>';
+                    }else{
+                        echo '<option value="'.$dia.'">'.$dia.'</option>';
+                    }
+                }
+            ?>
+            </select>
             <button type="submit">Crear producto</button>
         </form>
     </div>
@@ -65,16 +106,7 @@ tancarSessio();
                 <th>Editar</th>
                 <th>Eliminar</th>
             </tr>
-            <tr>
-                <td id="nom"></td>
-                <td id="preu"></td>
-                <td id="editar">
-                    <button id="editar"></button>
-                </td>
-                <td id="eliminar">
-                    <button id="eliminar"></button>
-                </td>
-            </tr>
+            <?php mostrarProductes() ?>
         </table>
     </div>
     <?php require_once __DIR__ . '/../includes/footer.php'; ?>
