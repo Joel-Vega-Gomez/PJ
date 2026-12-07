@@ -19,8 +19,8 @@ tancarSessio();
     <?php require_once __DIR__ . '/../includes/headerAdmin.php'; ?>
     <h1 id="titol"></h1>
     <p id="info"></p>
-    <button id="comandes"></button>
-    <button id="productes"></button>
+    <a href="adminProductes.php"><button id="productes">Cataleg</button></a>
+    
 
     <table id="taulaComandes">
         <tr>
@@ -36,6 +36,7 @@ tancarSessio();
             <td id="subtotal"></td>
         </tr>
     </table>
+    <?php mostrarTickets() ?>
     <?php require_once __DIR__ . '/../includes/footer.php'; ?>
 </body>
 </html>

@@ -49,5 +49,69 @@
             "email": "asd@asd.boom"
         },
         "id": 2
+    },
+    {
+        "ticket": [
+            {
+                "producte": "Aigua Mineral",
+                "preu": 0.8,
+                "quantitat": 8,
+                "subtotal": 6.4
+            },
+            {
+                "producte": "Suc de Taronja",
+                "preu": 1.5,
+                "quantitat": 8,
+                "subtotal": 12
+            },
+            {
+                "producte": "Entrepà de Pernil",
+                "preu": 3,
+                "quantitat": 5,
+                "subtotal": 15
+            }
+        ],
+        "total": "33.40",
+        "dadesClient": {
+            "nom": "testPol",
+            "telefon": "45326257",
+            "email": "pol@gmail.com"
+        },
+        "id": 3
+    },
+    {
+        "ticket": [
+            {
+                "producte": "Galetes Oreo",
+                "preu": 2.1,
+                "quantitat": 10,
+                "subtotal": 21
+            },
+            {
+                "producte": "Macedònia",
+                "preu": 2,
+                "quantitat": 3,
+                "subtotal": 6
+            },
+            {
+                "producte": "Pastís",
+                "preu": 2.5,
+                "quantitat": 1,
+                "subtotal": 2.5
+            },
+            {
+                "producte": "Pizza",
+                "preu": 2.5,
+                "quantitat": 4,
+                "subtotal": 10
+            }
+        ],
+        "total": "39.50",
+        "dadesClient": {
+            "nom": "joelTest",
+            "telefon": "4985773",
+            "email": "joel@gmail.com"
+        },
+        "id": 4
     }
 ]

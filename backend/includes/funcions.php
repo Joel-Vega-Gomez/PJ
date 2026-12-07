@@ -16,6 +16,47 @@ function validarLogin() {
     }
 }
 
+
+
+
+
+
+
+function mostrarTickets() {
+    $ruta = __DIR__ . "/../data/comandes.json";
+    $json = file_get_contents($ruta);
+    $tickets = json_decode($json, true);
+    if (empty($tickets)) {
+        echo "No hi ha tickets.";
+        return;
+    }
+    foreach ($tickets as $ticket) {
+        echo "<div>";
+            echo "<h3>Comanda #" . $ticket["id"] + 1 . "</h3>";
+            echo "<p>Nom: " . $ticket["dadesClient"]["nom"] . "</p>";
+            echo "<p>Telèfon: " . $ticket["dadesClient"]["telefon"] . "</p>";
+            echo "<p>Email: " . $ticket["dadesClient"]["email"] . "</p>";
+            echo "<strong>Productes:</strong>";
+            foreach ($ticket["ticket"] as $producte) {
+                echo "<li>";
+                    echo "<ul>";
+                    echo $producte["producte"] . " - ";
+                    echo $producte["preu"] . " € x ";
+                    echo $producte["quantitat"] . " = ";
+                    echo $producte["subtotal"] . " €";
+                    echo "</ul>";
+                echo "</li>";
+
+            }
+            echo "<h4>Total: " . $ticket["total"] . " €</h4>";
+            echo "<hr>";
+        echo "</div>";
+    }
+}
+
+
+
+
 function tancarSessio() {
 
     if (isset($_POST["tancarSessio"])) {
