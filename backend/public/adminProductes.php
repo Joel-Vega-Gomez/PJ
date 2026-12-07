@@ -26,24 +26,26 @@ tancarSessio();
             $json = file_get_contents($ruta);
             $productes = json_decode($json, true);
 
-            
+            $productesClon = [];
+
             // Recorre els productes troba el id coincident i l'elimina.
             foreach ($productes as $indice => $producte) {
-                if ($producte["id"] == $idProducte) unset($productes[$indice]);
+                if ($producte["id"] != $idProducte){
+                    $productesClon[] = $producte;
+                }
             }
 
             // Reorganizar índices del array
-            $productes = array_values($productes);
+            // $productes = array_values($productes);
 
-
-            $jsonActualitzat = json_encode($productes, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE);
+            $jsonActualitzat = json_encode($productesClon, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE);
             file_put_contents($ruta, $jsonActualitzat);
 
             // Evitar reenviament del formulari.
             header("Location: " . $_SERVER["PHP_SELF"]);
             exit;
         }
-?>
+    ?>
     <h1 id="titol"></h1>
     <p id="info"></p>
     <button id="comandes"></button>
