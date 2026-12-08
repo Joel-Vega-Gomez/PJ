@@ -41,34 +41,78 @@ tancarSessio();
             if ($editarProducto == true) {
                 $productosNuevos = [];
 
+                $imagen = $_FILES["imagen"]["name"];
+
+                $imagenJSON;
                 for ($i=0; $i < count($productes); $i++) { 
                     if ($idRecibido == $productes[$i]["id"]){
                         // $productosNuevos[] = $productes[$i];
-                        $productosNuevos[] = $productes[$i];
+                        // $productosNuevos[] = $productes[$i];
+                        $imagenJSON = $productes[$i]["imagen"];
                     }
                 }
 
-                $nombre = $_POST["nombre"];
-                $descripcion = $_POST["descripcion"];
-                $precio = $_POST["precio"];
-                
-                $imagen = $_FILES["imagen"]["name"];
-                $franjaHoraria = $_POST["franja"];
-                $dia = $_POST["dia"];
-
-                echo "<br>" . $nombre;
-                echo "<br>" . $descripcion;
-                echo "<br>" . $precio;
+        
+                $imatgeDefinitiva;
                 if ($imagen == "") {
-                    echo "<br>" . "--------";
+                    $imatgeDefinitiva = $imagenJSON;
                     // Este es el caso en que la imagen no se ha canviado, es decir se lee la ruta acutal del productes.json.
                     // y se pone aqui de nuevo
                 } else {
                     // Este es el caso donde la imagen si ha canviado, se pone la nueva ruta y se hace el move files.
-                    echo "<br>" . $imagen;
+                    $imatgeDefinitiva = "fotos/fotosProductes/" . $imagen;
                 }
-                echo "<br>" . $franjaHoraria;
-                echo "<br>" . $dia;
+
+                $algo = [
+                    "id" => $idRecibido,
+                    "nombre" => $_POST["nombre"],
+                    "descripcion" => $_POST["descripcion"],
+                    "precio" => $_POST["precio"],
+                    "franja-horaria" => $_POST["franja"],
+                    "imagen" => $imatgeDefinitiva,
+                    "diaOfertable" => $_POST["dia"],
+                    "dataOferta" => ""
+                ];
+
+
+                for ($i=0; $i < count($productes); $i++) { 
+                    if ($idRecibido == $productes[$i]["id"]){
+                        $productosNuevos [] = $algo;
+                    } else {
+                        $productosNuevos [] = $productes[$i];
+                    }
+
+                }
+
+                move_uploaded_file($_FILES["imagen"]["tmp_name"], $imatgeDefinitiva);
+                
+
+
+
+
+
+
+
+                $jsonActualitzat = json_encode($productosNuevos, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE);
+                file_put_contents($ruta, $jsonActualitzat);
+
+                // Evitar reenviament del formulari.
+                header("Location: " . $_SERVER["PHP_SELF"]);
+                exit;
+
+                // echo "<br>" . $nombre;
+                // echo "<br>" . $descripcion;
+                // echo "<br>" . $precio;
+                // if ($imagen == "") {
+                //     echo "<br>" . $imagenJSON;
+                //     // Este es el caso en que la imagen no se ha canviado, es decir se lee la ruta acutal del productes.json.
+                //     // y se pone aqui de nuevo
+                // } else {
+                //     // Este es el caso donde la imagen si ha canviado, se pone la nueva ruta y se hace el move files.
+                //     echo "<br>" . $imagen;
+                // }
+                // echo "<br>" . $franjaHoraria;
+                // echo "<br>" . $dia;
 
 
             } else {
