@@ -18,66 +18,133 @@ tancarSessio();
 </head>
 
 <body>
-    <?php        
-    if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST["enviar"])) {
-
-    $ruta = __DIR__ . "/../data/productes.json";
-    $json = file_get_contents($ruta);
-    $productes = json_decode($json, true);
-
-    $ruta2 = __DIR__ . "/../data/controlIdentificacio.json";
-    $json2 = file_get_contents($ruta2);
-    $aaaa = json_decode($json2, true);
-
-    $rutaImagen = "fotos/fotosProductes/" . $_FILES["imagen"]["name"];
-    move_uploaded_file($_FILES["imagen"]["tmp_name"], $rutaImagen);
-
-    $idNuevo = (int) substr($productes[count($productes)-1]["id"], 1) + 1;
-
-    if ($idNuevo > $aaaa["ultimoIdRegistrado"]) {
-        $cosaNueva = [
-            "ultimoIdRegistrado" => $idNuevo
-        ];
-        $algo = [
-            "id" => "p".$idNuevo,
-            "nombre" => $_POST['nombre'],
-            "descripcion" => $_POST['descripcion'],
-            "precio" => $_POST['precio'],
-            "franja-horaria" => $_POST['franja'],
-            "imagen" => $rutaImagen,
-            "diaOfertable" => $_POST['dia'],
-            "dataOferta" => ""
-            ];
-    }else{
-        $cosaNueva = [
-            "ultimoIdRegistrado" => $aaaa["ultimoIdRegistrado"] + 1
-        ];
-        $algo = [
-            "id" => "p" . ($aaaa["ultimoIdRegistrado"] + 1),
-            "nombre" => $_POST['nombre'],
-            "descripcion" => $_POST['descripcion'],
-            "precio" => $_POST['precio'],
-            "franja-horaria" => $_POST['franja'],
-            "imagen" => $rutaImagen,
-            "diaOfertable" => $_POST['dia'],
-            "dataOferta" => ""
-            ];
-    }
-
-    $productes[] = $algo;
+    <?php   
     
-    $jsonActualitzat = json_encode($productes, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE);
-    file_put_contents($ruta, $jsonActualitzat);
+        // Sirve para crear un producto nuevo.
 
-    $jsonActualitzat2 = json_encode($cosaNueva, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE);
-    file_put_contents($ruta2, $jsonActualitzat2);
+        if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST["enviar"])) {
+            
+            $idRecibido = $_POST["enviar"];
 
-    // Evitar reenviament del formulari.
-    header("Location: " . $_SERVER["PHP_SELF"]);
-    exit;
-    }
+            $ruta = __DIR__ . "/../data/productes.json";
+            $json = file_get_contents($ruta);
+            $productes = json_decode($json, true);
 
-    if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST["idProducte"])) {
+            $editarProducto = false;
+
+            for ($i=0; $i < count($productes); $i++) { 
+                if ($idRecibido == $productes[$i]["id"]){
+                    $editarProducto = true;
+                }
+            }
+
+            if ($editarProducto == true) {
+                $productosNuevos = [];
+
+                for ($i=0; $i < count($productes); $i++) { 
+                    if ($idRecibido == $productes[$i]["id"]){
+                        // $productosNuevos[] = $productes[$i];
+                        $productosNuevos[] = $productes[$i];
+                    }
+                }
+
+                $nombre = $_POST["nombre"];
+                $descripcion = $_POST["descripcion"];
+                $precio = $_POST["precio"];
+                
+                $imagen = $_FILES["imagen"]["name"];
+                $franjaHoraria = $_POST["franja"];
+                $dia = $_POST["dia"];
+
+                echo "<br>" . $nombre;
+                echo "<br>" . $descripcion;
+                echo "<br>" . $precio;
+                if ($imagen == "") {
+                    echo "<br>" . "--------";
+                    // Este es el caso en que la imagen no se ha canviado, es decir se lee la ruta acutal del productes.json.
+                    // y se pone aqui de nuevo
+                } else {
+                    // Este es el caso donde la imagen si ha canviado, se pone la nueva ruta y se hace el move files.
+                    echo "<br>" . $imagen;
+                }
+                echo "<br>" . $franjaHoraria;
+                echo "<br>" . $dia;
+
+
+            } else {
+                $ruta2 = __DIR__ . "/../data/controlIdentificacio.json";
+                $json2 = file_get_contents($ruta2);
+                $aaaa = json_decode($json2, true);
+
+                $rutaImagen = "fotos/fotosProductes/" . $_FILES["imagen"]["name"];
+                move_uploaded_file($_FILES["imagen"]["tmp_name"], $rutaImagen);
+
+                $idNuevo = (int) substr($productes[count($productes)-1]["id"], 1) + 1;
+
+                if ($idNuevo > $aaaa["ultimoIdRegistrado"]) {
+                    $cosaNueva = [
+                        "ultimoIdRegistrado" => $idNuevo
+                    ];
+                    $algo = [
+                        "id" => "p".$idNuevo,
+                        "nombre" => $_POST['nombre'],
+                        "descripcion" => $_POST['descripcion'],
+                        "precio" => $_POST['precio'],
+                        "franja-horaria" => $_POST['franja'],
+                        "imagen" => $rutaImagen,
+                        "diaOfertable" => $_POST['dia'],
+                        "dataOferta" => ""
+                        ];
+                }else{
+                    $cosaNueva = [
+                        "ultimoIdRegistrado" => $aaaa["ultimoIdRegistrado"] + 1
+                    ];
+                    $algo = [
+                        "id" => "p" . ($aaaa["ultimoIdRegistrado"] + 1),
+                        "nombre" => $_POST['nombre'],
+                        "descripcion" => $_POST['descripcion'],
+                        "precio" => $_POST['precio'],
+                        "franja-horaria" => $_POST['franja'],
+                        "imagen" => $rutaImagen,
+                        "diaOfertable" => $_POST['dia'],
+                        "dataOferta" => ""
+                    ];
+                }
+
+                $productes[] = $algo;
+                
+                $jsonActualitzat = json_encode($productes, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE);
+                file_put_contents($ruta, $jsonActualitzat);
+
+                $jsonActualitzat2 = json_encode($cosaNueva, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE);
+                file_put_contents($ruta2, $jsonActualitzat2);
+
+                // Evitar reenviament del formulari.
+                header("Location: " . $_SERVER["PHP_SELF"]);
+                exit;
+            }
+
+        }
+
+
+
+        // if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST["enviar"])) {
+
+        //     $ruta = __DIR__ . "/../data/productes.json";
+        //     $json = file_get_contents($ruta);
+        //     $productes = json_decode($json, true);
+
+
+        // }
+
+
+
+
+
+
+
+        // Recibe un ID i lo elimina de  prodcutos
+        if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST["idProducte"])) {
             // Id de producte pasat per parametre.
             $idProducte = $_POST["idProducte"];
 
@@ -100,7 +167,7 @@ tancarSessio();
             // Evitar reenviament del formulari.
             header("Location: " . $_SERVER["PHP_SELF"]);
             exit;
-        
+            
         }
     ?>
 
@@ -109,34 +176,19 @@ tancarSessio();
     <p id="info"></p>
     <a href="adminComandes.php"><button id="comandes">Comandes</button></a>
     <div id="edicioONouProducte">
-        <form method="POST" enctype="multipart/form-data">
-            <h2>Crear producto</h2>
+    
+    
+    
+    
+    
+    
+    
+    
+    <!-- Mira si se va a editar o no un producto i cargta el formulario correspondiente -->
+    <?php
 
-            <label for="nombre">Nombre:</label>
-            <input type="text" id="nombre" name="nombre">
-
-            <label for="descripcion">Descripción:</label>
-            <textarea id="descripcion" name="descripcion"></textarea>
-
-            <label for="precio">Precio:</label>
-            <input type="number" id="precio" name="precio" value="0">
-
-            <label for="imagen">Imagen:</label>
-            <input type="file" id="imagen" name="imagen">
-
-            <label for="esmorzar">Esmorzar</label>
-            <input type="radio" id="esmorzar" name="franja" value="esmorzar">
-
-            <label for="dinar">Dinar</label>
-            <input type="radio" id="dinar" name="franja" value="dinar">
-
-            <label for="berenar">Berenar</label>
-            <input type="radio" id="berenar" name="franja" value="berenar">
-
-            <label for="dia">Dia</label>
-            <select id="dia" name="dia">
-                <?php
-                date_default_timezone_set('Europe/Madrid');
+        function mirarDia() {
+            date_default_timezone_set('Europe/Madrid');
                 $diaActual = date("l");
                 $dias = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
                 foreach ($dias as $dia) {
@@ -146,10 +198,204 @@ tancarSessio();
                         echo '<option value="'.$dia.'">'.$dia.'</option>';
                     }
                 }
-                ?>
-            </select>
-            <button type="submit" name="enviar">Crear producto</button>
-        </form>
+        }
+
+        
+        if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST["editar"])) {
+            $ruta = __DIR__ . "/../data/productes.json";
+            $json = file_get_contents($ruta);
+            $productes = json_decode($json, true);
+
+
+            $idProducte =  $_POST["editar"];
+            for ($i=0; $i < count($productes); $i++) { 
+                if ($productes[$i]["id"] == $idProducte) {
+                    $nombre = $productes[$i]["nombre"];
+                    $descripcion = $productes[$i]["descripcion"];
+                    $precio = $productes[$i]["precio"];
+                    $imagen = $productes[$i]["imagen"];
+                    $franjaHoraria = $productes[$i]["franja-horaria"];
+                    $diaPasat = $productes[$i]["diaOfertable"];
+                }
+            }
+
+
+
+
+
+
+
+
+
+
+
+
+
+            echo '
+                <form method="POST" enctype="multipart/form-data">
+                    <h2>Crear producto</h2>
+
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" value="' . $nombre . '">
+
+                    <label for="descripcion">Descripción:</label>
+                    <textarea id="descripcion" name="descripcion">' . $descripcion . '</textarea>
+
+                    <label for="precio">Precio:</label>
+                    <input type="number" id="precio" name="precio"  value="' . $precio . '">';
+
+
+                    echo '
+                        <label for="imagen">Imagen:</label>
+                        <input type="file" id="imagen" name="imagen" value="' . $imagen . '">
+                        <img src="' . $imagen . '"/>
+                    ';
+
+
+                    $franjes = ['esmorzar', 'dinar', 'berenar'];
+                    foreach ($productes as $producte) {
+                        if ($producte["id"] == $idProducte) {
+                            $algo = $producte["franja-horaria"];
+                        }
+                    }
+
+                    foreach ($franjes as $franja) {
+                        if ($franja == $algo) {
+                            echo '
+                                <label for="' . $franja . '">' . $franja . '</label>
+                                <input type="radio" id="' . $franja . '" name="franja" value="' . $franja . '" checked>
+                            ';
+                        } else {
+                            echo '
+                                <label for="' . $franja . '">' . $franja . '</label>
+                                <input type="radio" id="' . $franja . '" name="franja" value="' . $franja . '">
+                            ';
+                        }
+                    }
+
+                    echo '
+                    <label for="dia">Dia</label>
+                    <select id="dia" name="dia">';
+                        $dias = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
+                        foreach ($dias as $dia) {
+                            if ($diaPasat == $dia) {
+                                echo '<option value="'.$dia.'" selected>'.$dia.'</option>';
+                            }else{
+                                echo '<option value="'.$dia.'">'.$dia.'</option>';
+                            }
+                        }
+                    echo '
+                    </select>
+                    <button type="submit" name="enviar" value="' . $idProducte . '">Crear producto</button>
+                </form>
+            ';
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            // $jsonActualitzat = json_encode($productesClon, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE);
+            // file_put_contents($ruta, $jsonActualitzat);
+
+            // // Evitar reenviament del formulari.
+            // header("Location: " . $_SERVER["PHP_SELF"]);
+            // exit;
+
+        } else {
+            echo '
+                <form method="POST" enctype="multipart/form-data">
+                    <h2>Crear producto</h2>
+
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre">
+
+                    <label for="descripcion">Descripción:</label>
+                    <textarea id="descripcion" name="descripcion"></textarea>
+
+                    <label for="precio">Precio:</label>
+                    <input type="number" id="precio" name="precio" value="0">
+
+                    <label for="imagen">Imagen:</label>
+                    <input type="file" id="imagen" name="imagen">
+
+                    <label for="esmorzar">Esmorzar</label>
+                    <input type="radio" id="esmorzar" name="franja" value="esmorzar">
+
+                    <label for="dinar">Dinar</label>
+                    <input type="radio" id="dinar" name="franja" value="dinar">
+
+                    <label for="berenar">Berenar</label>
+                    <input type="radio" id="berenar" name="franja" value="berenar">
+
+                    <label for="dia">Dia</label>
+                    <select id="dia" name="dia">';
+                        date_default_timezone_set('Europe/Madrid');
+                        $diaActual = date("l");
+                        $dias = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
+                        foreach ($dias as $dia) {
+                            if ($diaActual == $dia) {
+                                echo '<option value="'.$dia.'" selected>'.$dia.'</option>';
+                            }else{
+                                echo '<option value="'.$dia.'">'.$dia.'</option>';
+                            }
+                        }
+                    echo '
+                    </select>
+                    <button type="submit" name="enviar" value="' . $idProducte . '">Crear producto</button>
+                </form>
+            ';
+
+            // // Evitar reenviament del formulari.
+            // header("Location: " . $_SERVER["PHP_SELF"]);
+            // exit;
+        }
+    ?>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
     </div>
     <div id="cataleg">
         <table>

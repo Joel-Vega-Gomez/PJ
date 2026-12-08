@@ -34,7 +34,9 @@ function mostrarProductes() {
                 <td id='producto'>" . htmlspecialchars($producte["nombre"]) . "</td>
                 <td>" . htmlspecialchars($producte["precio"]) . " €</td>
                 <td>
-                    <button class='editar' data-id='" . htmlspecialchars($producte["id"]) . "'>Editar</button>
+                    <form method='post'>
+                        <button type='submit' class='editar' name='editar' value='" . htmlspecialchars($producte["id"]) . "'>Editar</button>
+                    </form>
                 </td>
                 <td>
                     <form method='post'>
