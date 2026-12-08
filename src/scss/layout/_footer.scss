@@ -1,0 +1,65 @@
+footer {
+    background: var(--brand-white);
+    border-top: 1px solid var(--light-border);
+    border-bottom: 3px solid var(--brand-blue);
+    padding: 25px 30px 15px;
+
+    #info {
+        display: flex;
+        justify-content: space-between;
+        gap: 30px;
+    }
+
+    #cantina,
+    #contacte {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    strong {
+        color: var(--brand-blue);
+        font-size: 18px;
+    }
+
+    p {
+        color: var(--brand-black);
+        line-height: 1.4;
+    }
+
+    #cantina p:last-child {
+        color: var(--light-muted);
+        font-size: 14px;
+    }
+
+    .icon-phone,
+    .icon-location,
+    .icon-drawer2 {
+        color: var(--brand-blue);
+        margin-right: 6px;
+    }
+
+    #copyright {
+        margin-top: 20px;
+        padding-top: 10px;
+        border-top: 1px solid var(--light-border);
+        text-align: center;
+        color: var(--light-muted);
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 768px) {
+    footer {
+        padding: 20px 15px 10px;
+
+        #info {
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        strong {
+            font-size: 16px;
+        }
+    }
+}

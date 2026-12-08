@@ -5,7 +5,7 @@ $rutaImagen = 'fotos/logoPJZ.png';
 
 echo '<header>
 
-        <img src="'.$rutaImagen.'" alt="" id="logo">
+        <img src="'.$rutaImagen.'" alt="" id="logo" width="70px">
         <p id="titol"></p>
 
         <nav>

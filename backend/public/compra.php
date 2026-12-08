@@ -6,6 +6,7 @@
     <title>Pàgina Compra</title>
     <script type="module" src="http://localhost:5173/@vite/client"></script>
     <script type="module" src="http://localhost:5173/src/js/tiquet.js"></script>
+    <script type="module" src="http://localhost:5173/src/js/main.js"></script>
 </head>
 <body>
     <?php require_once __DIR__ . '/../includes/header.php'; ?>
