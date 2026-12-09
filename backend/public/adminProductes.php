@@ -15,9 +15,10 @@
     <title>Pàgina Admin, Productes</title>
     <script type="module" src="http://localhost:5173/@vite/client"></script>
     <script type="module" src="http://localhost:5173/src/js/cataleg.js"></script>
+    <script type="module" src="http://localhost:5173/src/js/main.js"></script>
 </head>
 
-<body>
+<body id="boyComandes">
     <?php crearOEditar(); ?>
     <?php require_once __DIR__ . '/../includes/headerAdmin.php'; ?>
     <h1 id="titol"></h1>

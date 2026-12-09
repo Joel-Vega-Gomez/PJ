@@ -1,0 +1,49 @@
+#descripcioPrincipi {
+    margin-left: 20px;
+}
+
+#catalegProductes {
+    img, p {
+        max-width: 200px;
+    }
+}
+
+#carreto {
+    float: right;
+    padding: 20px;
+    margin: 20px;
+    background: var(--light-card);
+    border: 1px solid var(--light-border);
+    border-radius: 12px;
+
+    h2 {
+        color: var(--brand-blue);
+        margin: 0 0 15px;
+    }
+
+    img {
+        width: 60px;
+        border-radius: 6px;
+    }
+
+    button {
+        padding: 5px 9px;
+        border: 0;
+        border-radius: 5px;
+        background-color: rgb(188, 200, 255);
+        color: black;
+    }
+
+    #totalTicket {
+        font-size: 16px;
+    }
+
+    #botoFinalitzar {
+        padding: 10px 20px;
+        background: var(--brand-purple);
+        color: white;
+    }
+    * {
+        margin-bottom: 10px;
+    }
+}

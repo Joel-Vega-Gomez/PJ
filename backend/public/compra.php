@@ -1,4 +1,5 @@
-<?php require_once __DIR__ . '/../includes/funcions.php'; ?>
+<?php
+    session_start(); require_once __DIR__ . '/../includes/funcions.php'; ?>
 <!DOCTYPE html>
 <html lang="ca">
 <head>
@@ -9,12 +10,19 @@
     <script type="module" src="http://localhost:5173/src/js/main.js"></script>
 </head>
 <body>
-    <?php require_once __DIR__ . '/../includes/header.php'; ?>
+    
+    <?php
+        if (isset($_SESSION["usuari"])) {
+            require_once __DIR__ . '/../includes/headerAdmin.php';
+        }else{
+            require_once __DIR__ . '/../includes/header.php'; 
+        }
+    ?>
     <section id="catalegProductes">
         <h2 id="titol">Cataleg</h2>
-        <p id="descripcio">Pagina per emplenar el teu carreto.</p>
+        <p id="descripcioPrincipi">Pagina per emplenar el teu carreto.</p>
         
-        <div id="carreto" style="border: 1px solid black; float: right;">
+        <div id="carreto">
             <form action="finalitzacio.php" method="post">
                 <input type="hidden" name="ticketPortable" id="ticketPortable">
                 <h2>Carreto</h2>

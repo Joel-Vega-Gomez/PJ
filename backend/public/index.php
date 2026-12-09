@@ -1,58 +1,71 @@
-<?php require_once __DIR__ . '/../config/config.php';
-require_once __DIR__ . '/../includes/funcions.php';
+<?php
+    session_start();
+    require_once __DIR__ . '/../config/config.php';
+    require_once __DIR__ . '/../includes/funcions.php';
 ?>
 <!DOCTYPE html>
 <html lang="ca">
 <head>
     <meta charset="UTF-8">
-    <title>Pàgina inici</title>
-
     <script type="module" src="http://localhost:5173/@vite/client"></script>
     <script type="module" src="http://localhost:5173/src/js/main.js"></script>
     
+    <title>Pàgina inici</title>
+    <link rel="icon" type="image/png" href="fotos/logoPJZ.png">
+    
 </head>
 <body>
-    <?php require_once __DIR__ . '/../includes/header.php'; ?>
-    <section id="infoInici"> <!--La imatge de fons se li posa a aquesta section -->
 
-        <p id="fraccioDelDia"></p>
-        <h1 id="titol"></h1>
-        <p id="descripcio"></p>
-        <button id="comprar"></button>
-        <button id="veureOfertes"></button>
+    
+    <?php
+        if (isset($_SESSION["usuari"])) {
+            require_once __DIR__ . '/../includes/headerAdmin.php';
+        }else{
+            require_once __DIR__ . '/../includes/header.php'; 
+        }
+    ?>
+
+    <section id="infoInici">
+
+        <p id="fraccioDelDia">
+            <?php $hora = date('H:i');
+                if ($hora >= ESMORZAR_INICI && $hora < ESMORZAR_FINAL) {
+                    echo 'Esmorzar';
+                } elseif ($hora >= DINAR_INICI && $hora < DINAR_FINAL) {
+                    echo 'Dinar';
+                } else {
+                    echo 'Berenar';
+                }
+            ?>
+        </p>
+
+        <h1 id="titolInici">Energia entre classes</h1>
+
+        <p id="descripcio">Entrepans, begudes, bolleria del dia i menjar calent. Demana desde qualsevol lloc i recull al mostrador.</p>
+        
+        <a href="compra.php">
+            <button id="comprar">Tinc gana!</button>
+        </a>
+        
+        <a href="#titolSeccioTargetes">
+            <button id="veureOfertes">Ofertes, on?</button>
+        </a>
 
     </section>
+    
     <section id="seccioTargetes">
 
-        <h2 id="titol"></h2>
-        <p id="descripcio"></p>
+        <h2 id="titolSeccioTargetes">Ofertes</h2>
+
+        <p id="descripcio" style="margin-left: 20px;">Productes ofertats avui de manera aleatoria</p>
+        
         <?php
-        ofertaProductes();
+            ofertaProductes();
         ?>
-        <!-- div#targeta$$.targetaProdcute*3>img#imatgeProducte$$+p#titol+p#descripcio+p#preu+button#comprar -->
-        <div id="targeta01" class="targetaProdcute">
-            <img src="" alt="" id="imatgeProducte01">
-            <p id="titol"></p>
-            <p id="descripcio"></p>
-            <p id="preu"></p>
-            <button id="comprar"></button>
-        </div>
-        <div id="targeta02" class="targetaProdcute">
-            <img src="" alt="" id="imatgeProducte02">
-            <p id="titol"></p>
-            <p id="descripcio"></p>
-            <p id="preu"></p>
-            <button id="comprar"></button>
-        </div>
-        <div id="targeta03" class="targetaProdcute">
-            <img src="" alt="" id="imatgeProducte03">
-            <p id="titol"></p>
-            <p id="descripcio"></p>
-            <p id="preu"></p>
-            <button id="comprar"></button>
-        </div>
 
     </section>
+
     <?php require_once __DIR__ . '/../includes/footer.php'; ?>
+
 </body>
 </html>

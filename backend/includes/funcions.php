@@ -187,14 +187,6 @@ function ofertaProductes() {
         }
     }
 
-    // for ($i=0; $i < count($productes_Ofertables_Avui); $i++) { 
-    //     echo $productes_Ofertables_Avui[$i]["id"] . "<br>";
-    // }
-
-    // echo "Productes ofertables avui: " . count($productes_Ofertables_Avui) . "<br>";
-
-
-
     // Compta els productes ofertats.
     $comptador_Productes_Ofertats_Avui = 0;
     for ($i=0; $i < count($productes_Ofertables_Avui); $i++) {
@@ -213,25 +205,6 @@ function ofertaProductes() {
         // Aqui acabaria la funcio.
         for ($i = 0; $i < count($productes_Ofertables_Avui); $i++) {
             if ($productes_Ofertables_Avui[$i]["dataOferta"]!=""){
-                // echo '
-                // <div class="producte-card" style="border: 1px solid black; padding: 20px; margin: 20px; background-color: #eee;">
-
-                //     <div class="producte-header">
-                //         <span class="producte-preu">
-                //         ' . number_format($productes_Ofertables_Avui[$i]["precio"], 2, ',', '.') . ' €
-                //         </span>
-                //     </div>
-
-                //     <h3 class="producte-nom">
-                //     ' . htmlspecialchars($productes_Ofertables_Avui[$i]["nombre"]) . '
-                //     </h3>
-
-                //     <p class="producte-descripcio">
-                //     ' . htmlspecialchars($productes_Ofertables_Avui[$i]["descripcion"]) . '
-                //     </p>
-
-                // </div>
-                // ';
                 $productes_En_Oferta [] = $productes_Ofertables_Avui[$i];
             }
         }
@@ -289,9 +262,6 @@ function ofertaProductes() {
             $counter++;
         }
     }
-    // echo "<br>------------------------------------------------------------------------------<br>";
-
-
 
 
 
@@ -309,13 +279,9 @@ function ofertaProductes() {
     foreach($productos as $producto) {
         if ($producto["dataOferta"] == $diaActual) {
             echo '
-                <div class="producte-card" style="border: 1px solid black; padding: 20px; margin: 20px; background-color: #eee;">
+                <div class="producte-card">
 
-                    <div class="producte-header">
-                        <span class="producte-preu">
-                        ' . number_format($producto["precio"], 2, ',', '.') . ' €
-                        </span>
-                    </div>
+                    <img src="'.$producto["imagen"].'"></img>
 
                     <h3 class="producte-nom">
                     ' . htmlspecialchars($producto["nombre"]) . '
@@ -324,6 +290,12 @@ function ofertaProductes() {
                     <p class="producte-descripcio">
                     ' . htmlspecialchars($producto["descripcion"]) . '
                     </p>
+
+                    <div class="producte-header">
+                        <span class="producte-preu">
+                        ' . number_format($producto["precio"], 2, ',', '.') . ' €
+                        </span>
+                    </div>
 
                 </div>
                 ';

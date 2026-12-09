@@ -1,18 +1,18 @@
 :root {
-  --brand-blue: #2050CC;
-  --brand-purple: #6010FF;
-  --brand-white: #FFFFFF;
-  --brand-black: #000000;
-  --light-bg: #F4F6FC;
-  --light-card: #FFFFFF;
-  --light-border: #E5E9F2;
-  --light-muted: #737D91;
-  --dark-bg: #111522;
-  --dark-card: #1C2335;
-  --dark-input: #252E43;
-  --dark-muted: #929BB0;
-  --success: #35C98B;
-  --error: #FF5C70;
+    --brand-blue: #2050CC;
+    --brand-purple: #6010FF;
+    --brand-white: #FFFFFF;
+    --brand-black: #000000;
+    --light-bg: #F4F6FC;
+    --light-card: #FFFFFF;
+    --light-border: #E5E9F2;
+    --light-muted: #737D91;
+    --dark-bg: #111522;
+    --dark-card: #1C2335;
+    --dark-input: #252E43;
+    --dark-muted: #929BB0;
+    --success: #35C98B;
+    --error: #FF5C70;
 }
 
 .hiden {
@@ -35,3 +35,12 @@
     }
 }
 /////////////////////////////////////
+
+body {
+    background-color: var(--light-bg);
+}
+
+h2 {
+    margin-left: 20px;
+    margin-top: 20px;
+}

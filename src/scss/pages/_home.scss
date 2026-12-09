@@ -1,0 +1,60 @@
+
+#infoInici {
+    width: 100%;
+    min-height: 480px;
+    box-sizing: border-box;
+    padding: 60px 7%;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+
+    background-image:
+        linear-gradient(
+            90deg,
+            var(--light-muted) 0%,
+            var(--light-bg) 100%
+        );
+        *{
+            margin-bottom: 10px;
+        }
+}
+
+#fraccioDelDia {
+    display: inline-block;
+    padding: 7px 15px;
+    margin: 0 0 12px 0;
+
+    background-color: rgba(63, 63, 129, 0.35);
+    border-radius: 30px;
+
+    color: #dce5ff;
+}
+
+#comprar,
+#veureOfertes {
+    padding: 15px 25px;
+    border: none;
+    border-radius: 30px;
+
+    font-size: 14px;
+}
+
+#comprar {
+    background: linear-gradient(110deg, #3548ed, #701cff);
+    color: white;
+    margin-right: 10px;
+}
+
+#veureOfertes {
+    background-color: #2b3447;
+    color: white;
+}
+
+#comprar:hover {
+    box-shadow: 0 6px 20px rgba(90, 40, 255, 0.4);
+}
+#veureOfertes:hover {
+    background-color: #4c5f83;
+}

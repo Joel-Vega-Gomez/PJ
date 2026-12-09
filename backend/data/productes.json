@@ -7,7 +7,7 @@
         "franja-horaria": "berenar",
         "imagen": "fotos\/fotosProductes\/entrepàVegetal.jpg",
         "diaOfertable": "Sunday",
-        "dataOferta": "Sunday"
+        "dataOferta": ""
     },
     {
         "id": "p02",
@@ -26,8 +26,8 @@
         "precio": 0.8,
         "franja-horaria": "esmorzar",
         "imagen": "fotos\/fotosProductes\/aigua.png",
-        "diaOfertable": "Monday",
-        "dataOferta": ""
+        "diaOfertable": "Wednesday",
+        "dataOferta": "Wednesday"
     },
     {
         "id": "p04",
@@ -37,7 +37,7 @@
         "franja-horaria": "esmorzar",
         "imagen": "fotos\/fotosProductes\/sucTaronja.jpg",
         "diaOfertable": "Sunday",
-        "dataOferta": "Sunday"
+        "dataOferta": ""
     },
     {
         "id": "p05",
@@ -47,7 +47,7 @@
         "franja-horaria": "berenar",
         "imagen": "fotos\/fotosProductes\/sucFruites.jpg",
         "diaOfertable": "Sunday",
-        "dataOferta": "Sunday"
+        "dataOferta": ""
     },
     {
         "id": "p06",

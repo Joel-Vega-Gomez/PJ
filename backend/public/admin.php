@@ -16,6 +16,7 @@ if (isset($_SESSION["usuari"])) {
     <title>Pàgina admin login</title>
     <script type="module" src="http://localhost:5173/@vite/client"></script>
     <script type="module" src="http://localhost:5173/src/js/main.js"></script>
+    <style>footer{position: fixed;width: 97%;bottom: 0;}</style>
 </head>
 <body>
     <?php require_once __DIR__ . '/../includes/header.php'; ?>

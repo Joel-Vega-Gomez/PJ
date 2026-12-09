@@ -1,0 +1,46 @@
+.producte-card {
+    display: inline-block;
+    background-color: var(--light-card);
+    width: fit-content;
+    height: auto;
+    padding: 20px;
+    margin: 20px; margin-right: 0px;
+    border: 1px solid var(--light-border);
+    border-radius: 10px;
+
+    * {
+        margin-bottom: 14px;
+    }
+
+    img {
+        border-radius: 6px;
+    }
+
+    .producte-nom {
+        color: var(--brand-blue);
+    }
+}
+
+.targetaProdcute {
+    display: inline-block;
+    background-color: var(--light-card);
+    width: fit-content;
+    height: auto;
+    padding: 20px;
+    margin: 20px; margin-right: 0px;
+    border: 1px solid var(--light-border);
+    border-radius: 10px;
+
+    * {
+        margin-bottom: 14px;
+        display: block;
+    }
+
+    #preu, #simbol {
+        display: inline;
+    }
+
+    strong {
+        color: var(--brand-blue);
+    }
+}

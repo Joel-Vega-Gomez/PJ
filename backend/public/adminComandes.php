@@ -15,7 +15,7 @@ tancarSessio();
     <script type="module" src="http://localhost:5173/@vite/client"></script>
     <script type="module" src="http://localhost:5173/src/js/main.js"></script>
 </head>
-<body>
+<body id="boyComandes">
     <?php require_once __DIR__ . '/../includes/headerAdmin.php'; ?>
     <h1 id="titol"></h1>
     <p id="info"></p>
