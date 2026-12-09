@@ -29,11 +29,17 @@ let email;
 
 form.addEventListener("submit", (e) => {
     for (let i = 0; i < container2.length; i++) {
+        let fila = container2[i];
+
+        if (!fila.querySelector(".titolProducte")) {
+            continue;
+        }
+
         ticket.push({
-            producte: container2[i].querySelector(".titolProducte").textContent,
-            preu: parseFloat(container2[i].querySelector(".preu").textContent),
-            quantitat: parseInt(container2[i].querySelector(".quantitat").textContent),
-            subtotal: parseFloat(container2[i].querySelector(".totalFila").textContent)
+            producte: fila.querySelector(".titolProducte").textContent,
+            preu: parseFloat(fila.querySelector(".preu").textContent),
+            quantitat: parseInt(fila.querySelector(".quantitat").textContent),
+            subtotal: parseFloat(fila.querySelector(".totalFila").textContent)
         });
     }
 

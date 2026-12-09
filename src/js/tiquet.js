@@ -74,7 +74,7 @@ function afegirProducte(e) {
     tdTotalFila.appendChild(totalFilaSimbol);
 
     // Afegeix tots els elements a la fila del producte.
-    fila.append(tdImatge, tdTitol, tdPreu, tdBotoMenys, tdBotoMes, tdBotoEliminar, tdTotalFila);
+    fila.append(tdTitol, tdImatge, tdPreu, tdBotoMenys, tdBotoMes, tdBotoEliminar, tdTotalFila);
 
 
     // Extreu la llista de productes del ticket.
