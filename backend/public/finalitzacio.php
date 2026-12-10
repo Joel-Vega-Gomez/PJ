@@ -1,4 +1,5 @@
 <?php
+session_start();
 if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST["comandaJSON"])) {
 
     $json = $_POST["comandaJSON"];
@@ -48,13 +49,19 @@ require_once __DIR__ . '/../config/config.php';
     <title>Pàgina Finalització</title>
     <script type="module" src="http://localhost:5173/@vite/client"></script>
     <script type="module" src="http://localhost:5173/src/js/comanda.js"></script>
+    <script type="module" src="http://localhost:5173/src/js/main.js"></script>
 </head>
 <body>
-    <?php require_once __DIR__ . '/../includes/header.php'; ?>
+    <?php
+        if (isset($_SESSION["usuari"])) {
+            require_once __DIR__ . '/../includes/headerAdmin.php';
+        }else{
+            require_once __DIR__ . '/../includes/header.php'; 
+        }
+    ?>
     <img id="tickComandes" src="fotos/tickComandes.png" alt="tickComandes.png" class="hiden animar">
     <section id="crearComanda" class="hiden">
         <h2 id="titol">Revisa la teva Comanda</h2>
-        <p id="descripcio">Algo</p>
 
         <div id="comandaContainer" style="border: 1px solid black;">
             <table id="taulaComanda">

@@ -9,7 +9,6 @@
     <script type="module" src="http://localhost:5173/src/js/main.js"></script>
 </head>
 <body>
-    
     <?php
         if (isset($_SESSION["usuari"])) {
             require_once __DIR__ . '/../includes/headerAdmin.php';
