@@ -117,16 +117,24 @@ function carregarProductes(){
 
     $horaActual = date('H:i');
 
+    $diaActual = date('l');
+    $oferta = 0.9;
+
     $estaForaDeHorari = FALSE;
 
     for ($i = 0; $i < count($productos); $i++) {
+        $productoAhora = $productos[$i];
+
+        if ($productoAhora["dataOferta"] == $diaActual) {
+            $productoAhora["precio"] = $productoAhora["precio"] * 0.9;
+        }
 
         if (($productos[$i]["franja-horaria"] == "esmorzar") and $horaActual >= ESMORZAR_INICI && $horaActual < ESMORZAR_FINAL) {
             echo '<div id="targeta01" class="targetaProdcute">
                 <img src="'.$productos[$i]["imagen"].'" alt="'.$productos[$i]["nombre"].'" id="imatgeProducte01">
                 <strong id="titol">'.$productos[$i]["nombre"].'</strong>
                 <p id="descripcio">'.$productos[$i]["descripcion"].'</p>
-                <p id="preu">'.$productos[$i]["precio"].'<p id="simbol">€</p></p>
+                <p id="preu">'.$productoAhora["precio"].'<p id="simbol">€</p></p>
                 <button id="comprar">Comprar</button>
             </div>';
             $estaForaDeHorari = TRUE;
@@ -137,7 +145,7 @@ function carregarProductes(){
                 <img src="'.$productos[$i]["imagen"].'" alt="'.$productos[$i]["nombre"].'" id="imatgeProducte01">
                 <strong id="titol">'.$productos[$i]["nombre"].'</strong>
                 <p id="descripcio">'.$productos[$i]["descripcion"].'</p>
-                <p id="preu">'.$productos[$i]["precio"].'<p id="simbol">€</p></p>
+                <p id="preu">'.$productoAhora["precio"].'<p id="simbol">€</p></p>
                 <button id="comprar">Comprar</button>
             </div>';
             $estaForaDeHorari = TRUE;
@@ -148,7 +156,7 @@ function carregarProductes(){
                 <img src="'.$productos[$i]["imagen"].'" alt="'.$productos[$i]["nombre"].'" id="imatgeProducte01">
                 <strong id="titol">'.$productos[$i]["nombre"].'</strong>
                 <p id="descripcio">'.$productos[$i]["descripcion"].'</p>
-                <p id="preu">'.$productos[$i]["precio"].'<p id="simbol">€</p></p>
+                <p id="preu">'.$productoAhora["precio"].'<p id="simbol">€</p></p>
                 <button id="comprar">Comprar</button>
             </div>';
             $estaForaDeHorari = TRUE;
@@ -293,7 +301,7 @@ function ofertaProductes() {
 
                     <div class="producte-header">
                         <span class="producte-preu">
-                        ' . number_format($producto["precio"], 2, ',', '.') . ' €
+                        ' . (number_format($producto["precio"] * 0.9, 2, ',', '.')) . ' €
                         </span>
                     </div>
 
