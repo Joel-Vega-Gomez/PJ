@@ -30,7 +30,7 @@ echo '<header>
             </ul>
 
             <button id="cambiarDeTema"></button>
-            <button id="carretoHeader"></button>
+            <a href="compra.php"><button id="carretoHeader">C</button></a>
 
             <form action="adminComandes.php" method="POST" style="display: inline;">
                 <button type="submit" name="tancarSessio" style=" border: 0; padding: 10px 14px; background-color: rgba(255, 0 ,0 ,0.1); margin: 10px; border-radius: 20px; color: #c44;">Tancar sessió</button>

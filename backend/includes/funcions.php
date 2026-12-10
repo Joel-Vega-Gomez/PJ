@@ -317,13 +317,15 @@ function ofertaProductes() {
 };
 
 
+function gestionarProductes(){
+    crearOEditar();
+    carregarPerEditar();
+    elimianar(); 
+}
 
 
 
-function crearOEditar() {
-
-    // Sirve para crear un producto nuevo.
-
+function crearOEditar(){
     if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST["enviar"])) {
         
         $idRecibido = $_POST["enviar"];
@@ -458,46 +460,8 @@ function crearOEditar() {
 
     }
 
-
-
-
-
-
-
-
-    // Recibe un ID i lo elimina de  prodcutos
-    if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST["idProducte"])) {
-        // Id de producte pasat per parametre.
-        $idProducte = $_POST["idProducte"];
-
-        $ruta = __DIR__ . "/../data/productes.json";
-        $json = file_get_contents($ruta);
-        $productes = json_decode($json, true);
-
-        $productesClon = [];
-
-        // Recorre els productes troba el id coincident i l'elimina.
-        foreach ($productes as $indice => $producte) {
-            if ($producte["id"] != $idProducte){
-                $productesClon[] = $producte;
-            }
-        }
-
-        $jsonActualitzat = json_encode($productesClon, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE);
-        file_put_contents($ruta, $jsonActualitzat);
-
-        // Evitar reenviament del formulari.
-        header("Location: " . $_SERVER["PHP_SELF"]);
-        exit;
-        
-    }
-}
-
-
-
-
-function elimianar() {
-
+};
+function carregarPerEditar(){
     function mirarDia() {
         date_default_timezone_set('Europe/Madrid');
             $diaActual = date("l");
@@ -644,6 +608,39 @@ function elimianar() {
         // header("Location: " . $_SERVER["PHP_SELF"]);
         // exit;
     }
-}
+};
+
+
+function elimianar() {
+
+// Recibe un ID i lo elimina de  prodcutos
+    if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST["idProducte"])) {
+        // Id de producte pasat per parametre.
+        $idProducte = $_POST["idProducte"];
+
+        $ruta = __DIR__ . "/../data/productes.json";
+        $json = file_get_contents($ruta);
+        $productes = json_decode($json, true);
+
+        $productesClon = [];
+
+        // Recorre els productes troba el id coincident i l'elimina.
+        foreach ($productes as $indice => $producte) {
+            if ($producte["id"] != $idProducte){
+                $productesClon[] = $producte;
+            }
+        }
+
+        $jsonActualitzat = json_encode($productesClon, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE);
+        file_put_contents($ruta, $jsonActualitzat);
+
+        // Evitar reenviament del formulari.
+        header("Location: " . $_SERVER["PHP_SELF"]);
+        exit;
+        
+    }
+    
+};
+
 
 ?>
