@@ -23,7 +23,7 @@
     <?php require_once __DIR__ . '/../includes/headerAdmin.php'; ?>
     <h1 id="titol"></h1>
     <p id="info"></p>
-    <a href="adminComandes.php"><button id="comandes">Comandes</button></a>
+    <a href="adminComandes.php"><button id="productesCataleg">Comandes</button></a>
     <div id="edicioONouProducte">
     <?php elimianar(); ?>
     </div>

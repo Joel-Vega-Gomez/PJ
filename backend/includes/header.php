@@ -19,7 +19,7 @@ echo '<header>
             </label>
         </nav>
 
-        <div id="navOcult" class="ocult">
+        <div id="navOcult" class="ocult" style="padding-right: 10px;">
             <ul>
                 <li><a href="' . PAGINA_INICI . '">Inici</a></li>
                 <li><a href="' . PAGINA_COMPRA . '">Comprar</a></li>

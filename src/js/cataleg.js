@@ -16,3 +16,8 @@ cataleg.addEventListener("click", (e) => {// function eliminarProducte(){}
     }
 
 });
+
+// Canviar la imatge visualment
+let input = document.querySelector('input[type="file"]');
+let img = document.getElementById("edicioONouProducte").querySelector('img');
+input.addEventListener('change', function () {if (this.files[0]) {img.src = URL.createObjectURL(this.files[0])}});

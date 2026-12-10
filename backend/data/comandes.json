@@ -122,5 +122,80 @@
     },
     {
         "id": 7
+    },
+    {
+        "ticket": [
+            {
+                "producte": "Aigua Mineral",
+                "preu": 0.8,
+                "quantitat": 1,
+                "subtotal": 0.8
+            },
+            {
+                "producte": "Suc de Taronja",
+                "preu": 1.5,
+                "quantitat": 1,
+                "subtotal": 1.5
+            }
+        ],
+        "total": "2.30",
+        "dadesClient": {
+            "nom": "asd",
+            "telefon": "asd",
+            "email": "asd@echoniga.chigga"
+        },
+        "id": 8
+    },
+    {
+        "ticket": [
+            {
+                "producte": "Aigua Mineral",
+                "preu": 0.8,
+                "quantitat": 2,
+                "subtotal": 1.6
+            }
+        ],
+        "total": "1.60",
+        "dadesClient": {
+            "nom": "you",
+            "telefon": "ever",
+            "email": "know@make.wish"
+        },
+        "id": 9
+    },
+    {
+        "ticket": [
+            {
+                "producte": "Pastís",
+                "preu": 2.5,
+                "quantitat": 1,
+                "subtotal": 2.5
+            },
+            {
+                "producte": "Macedònia",
+                "preu": 2,
+                "quantitat": 1,
+                "subtotal": 2
+            },
+            {
+                "producte": "Iogurt",
+                "preu": 1.2,
+                "quantitat": 2,
+                "subtotal": 2.4
+            },
+            {
+                "producte": "Galetes Oreo",
+                "preu": 2.1,
+                "quantitat": 1,
+                "subtotal": 2.1
+            }
+        ],
+        "total": "9.00",
+        "dadesClient": {
+            "nom": "foe",
+            "telefon": "171717170",
+            "email": "auuu@euuuu.cat"
+        },
+        "id": 10
     }
 ]

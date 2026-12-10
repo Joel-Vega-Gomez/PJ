@@ -65,7 +65,7 @@ function mostrarTickets() {
         return;
     }
     foreach ($tickets as $ticket) {
-        echo "<div>";
+        echo "<div class='comandaCard'>";
             echo "<h3>Comanda #" . $ticket["id"] + 1 . "</h3>";
             echo "<p>Nom: " . $ticket["dadesClient"]["nom"] . "</p>";
             echo "<p>Telèfon: " . $ticket["dadesClient"]["telefon"] . "</p>";

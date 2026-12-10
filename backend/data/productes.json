@@ -3,9 +3,9 @@
         "id": "p01",
         "nombre": "Entrepà Vegetal",
         "descripcion": "Entrepà vegetal amb ingredients frescos i variats.",
-        "precio": 3.5,
+        "precio": "3.5",
         "franja-horaria": "berenar",
-        "imagen": "fotos\/fotosProductes\/entrepàVegetal.jpg",
+        "imagen": "fotos\/fotosProductes\/salsaDeLlaveAcida.png",
         "diaOfertable": "Sunday",
         "dataOferta": ""
     },
@@ -27,7 +27,7 @@
         "franja-horaria": "esmorzar",
         "imagen": "fotos\/fotosProductes\/aigua.png",
         "diaOfertable": "Wednesday",
-        "dataOferta": "Wednesday"
+        "dataOferta": ""
     },
     {
         "id": "p04",
@@ -113,7 +113,7 @@
         "id": "p12",
         "nombre": "Entrepà Vegetal",
         "descripcion": "Entrepà amb verdures fresques i ingredients variats.",
-        "precio": 3.5,
+        "precio": "3.5",
         "franja-horaria": "esmorzar",
         "imagen": "fotos\/fotosProductes\/bocata.png",
         "diaOfertable": "Friday",
@@ -187,7 +187,7 @@
         "franja-horaria": "dinar",
         "imagen": "fotos\/fotosProductes\/pizza.jpg",
         "diaOfertable": "Thursday",
-        "dataOferta": ""
+        "dataOferta": "Thursday"
     },
     {
         "id": "p20",
